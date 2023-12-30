@@ -2,4 +2,4 @@ Este mod te permite darle diferente tipos de regalos a Monika, contando con un t
 
 Lista de regalos:
 
-## Consumibles
+### Consumibles
