@@ -1,1 +1,3 @@
-Welcome to the Pruebas wiki!
+En este wiki encontrarás información detallada sobre el funcionamiento del MAS, consultaas, entre otros.
+
+# Índice:
