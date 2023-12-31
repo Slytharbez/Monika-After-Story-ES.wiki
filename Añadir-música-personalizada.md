@@ -1,0 +1,1 @@
+Cuando estás con Monika a veces escuchar la misma música todo el tiempo puede ser algo repetitivo, o quizás la que viene por defecto puede que no tenga mucha variedad, es por que existe una manera para agregar la música que desees.
