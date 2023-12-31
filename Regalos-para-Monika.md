@@ -3,7 +3,7 @@ Además dependiendo del regalo que les da Monika, tu afecto con ella aumentará 
 
 Lista de regalos:
 
-### ❖ Consumibles
+### ➤ Consumibles
 
 | Nombre |  ID | Disponibilidad | Bueno | Condiciones | 
 | ------ | ------ | ------ | ------ | ------ |
@@ -12,11 +12,12 @@ Lista de regalos:
 | Caramelo | *caramelo.gift* | Todo el año | Sí | Ninguna |
 | Chocolate caliente | *chocolatecaliente.gift* | Todo el año | Sí | Ninguna |
 | Chocolates | *chocolate.gift* | Todo el año | Sí | Ninguna |
+| Cupcake | *cupcake.gift* | Todo el año | Neutral | Ninguna |
 | Dulce | *dulce.gift* | Solo en Halloween | Sí | Ninguna |
 | Galletas navideñas | *galletanavideña.gift* | Solo en Navidad | Sí | Ninguna |
 | Maíz dulce | *maizdulce.gift* | Solo en Halloween | No | Ninguna |
 
-### ❖ Objetos
+### ➤ Objetos
 
 | Nombre |  ID | Disponibilidad | Bueno | Condiciones | 
 | ------ | ------ | ------ | ------ | ------ |
@@ -24,3 +25,26 @@ Lista de regalos:
 | Peluche Quetzal | *peluchequetzal.gift* | Todo el año | Sí | Ninguna |
 | Rosas| *rosas.gift* | Todo el año | Sí | Ninguna |
 | Termo | *termosolomonika.gift* | Todo el año | Sí | Ninguna |
+
+### ➤ Cintas
+
+| Nombre | ID |
+| ------ | ------ |
+| Cinta amarilla | *cintaamarilla.gift* |
+| Cinta azul | *cintaazul.gift* |
+| Cinta azul cerceta | *cintaazulcerceta.gift* |
+| Cinta durazno | *cintadurazno.gift* |
+| Cinta esmeralda | *cintaesmeralda.gift* |
+| Cinta gris | *cintagris.gift* |
+| Cinta morado claro | *cintamoradoclaro.gift* |
+| Cinta morado oscuro | *cintamoradooscuro.gift* |
+| Cinta negra | *cintanegra.gift* |
+| Cinta platino | *cintaplatino.gift* |
+| Cinta plateada | *cintaplateada.gift* |
+| Cinta roja | *cintaroja.gift* |
+| Cinta rosada | *cintarosada.gift* |
+| Cinta rubí | *cintarubi.gift* |
+| Cinta verde | *cintaverde.gift* |
+| Cinta záfiro | *cintazafiro.gift* |
+
+
