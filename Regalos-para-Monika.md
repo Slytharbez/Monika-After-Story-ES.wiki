@@ -22,5 +22,5 @@ Lista de regalos:
 | ------ | ------ | ------ | ------ | ------ |
 | Anillo de promesa | *anillopromesa.gift* | Todo el año | Sí | Tener al menos 400 de afecto |
 | Peluche Quetzal | *peluchequetzal.gift* | Todo el año | Sí | Ninguna |
-| Rosas| *rosas.gift* | Todo el año | Sí | Ninguna|
+| Rosas| *rosas.gift* | Todo el año | Sí | Ninguna |
 | Termo | *termosolomonika.gift* | Todo el año | Sí | Ninguna |
