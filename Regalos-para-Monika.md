@@ -1,4 +1,4 @@
-Este mod te permite darle diferente tipos de regalos a Monika, contando con un total de 30 regalos, a continuación verás cuáles son y como puedes darle esos regalos a Monika.
+Este mod te permite darle diferente tipos de regalos a Monika, contando con un total de 30 regalos, a continuación verás cuáles son y como puedes darle esos regalos a Monika. 
 Además dependiendo del regalo que les da Monika, tu afecto con ella aumentará o disminuirá
 
 Lista de regalos:
