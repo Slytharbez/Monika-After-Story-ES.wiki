@@ -1,6 +1,6 @@
 Este mod te permite darle diferente tipos de regalos a Monika, contando con un total de 30 regalos, a continuación verás cuáles son y como puedes darle esos regalos a Monika. Además dependiendo del regalo que les a Monika, tu afecto con ella aumentará o disminuirá
 
-➣ Tutorial:
+### ➤ Tutorial:
 
 Paso 1:
 Dirígete a tu barra de búsqueda y escribe "Opciones del Explorador de archivos". Si no tienes barra de búsqueda presiona teclas Windows + R, al hacer eso se te abrirá la ventana "Ejecutar", lo siguiente que tendrás que hacer es poner este comando "control.exe folders" y luego presionar la tecla enter para que se abra la ventana Opciones del Explorador de archivos.
@@ -11,7 +11,7 @@ En la ventana Opciones del Explorador de archivos, haz click en la pestaña "Ver
 Paso 3:
 Dirígete a la carpeta donde tienes instalado el Monika After Story y luego abre la carpeta "characters", dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que tendrá la extensión .txt, cámbiala por .gift, luego escribe el regalo que quieres entregarle a Monika y eso es todo, este proceso lo puedes hacer con el juego cerrado o abierto
 
-➣ Lista de regalos:
+➤ Lista de regalos:
 
 ### ➤ Consumibles
 
