@@ -36,8 +36,8 @@ Lista de regalos:
 | Cinta durazno | *cintadurazno.gift* |
 | Cinta esmeralda | *cintaesmeralda.gift* |
 | Cinta gris | *cintagris.gift* |
-| Cinta morado claro | *cintamoradoclaro.gift* |
-| Cinta morado oscuro | *cintamoradooscuro.gift* |
+| Cinta púrpura claro | *cintapurpuraclaro.gift* |
+| Cinta púrpura oscuro | *cintapurpuraoscuro.gift* |
 | Cinta negra | *cintanegra.gift* |
 | Cinta platino | *cintaplatino.gift* |
 | Cinta plateada | *cintaplateada.gift* |
