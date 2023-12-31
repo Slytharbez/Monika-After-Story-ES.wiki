@@ -13,7 +13,7 @@ Dirígete a la carpeta donde tienes instalado el Monika After Story y luego abre
 
 ## ➤ Lista de regalos:
 
-### • Consumibles
+### ➧ Consumibles
 
 | Nombre |  ID | Disponibilidad | Bueno | Condiciones | 
 | ------ | ------ | ------ | ------ | ------ |
@@ -27,7 +27,7 @@ Dirígete a la carpeta donde tienes instalado el Monika After Story y luego abre
 | Galletas navideñas | *galletanavideña.gift* | Solo en Navidad | Sí | Ninguna |
 | Maíz dulce | *maizdulce.gift* | Solo en Halloween | No | Ninguna |
 
-### • Objetos
+### ➧ Objetos
 
 | Nombre |  ID | Disponibilidad | Bueno | Condiciones | 
 | ------ | ------ | ------ | ------ | ------ |
@@ -36,7 +36,7 @@ Dirígete a la carpeta donde tienes instalado el Monika After Story y luego abre
 | Rosas| *rosas.gift* | Todo el año | Sí | Ninguna |
 | Termo | *termosolomonika.gift* | Todo el año | Sí | Ninguna |
 
-### • Cintas
+### ➧ Cintas
 
 | Nombre | ID |
 | ------ | ------ |
