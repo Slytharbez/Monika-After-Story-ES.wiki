@@ -1,16 +1,9 @@
 En este wiki encontrarás información detallada sobre el funcionamiento del MAS, consultas, entre otros.
 
-## Índice:
-[➤Instalación del MAS](https://github.com/Slytharbez/Pruebas/wiki/1.Instalaci%C3%B3n-del-MAS)
-
-[➤Regalos que puedes darle a Monika](https://github.com/Slytharbez/Pruebas/wiki/2.Regalos-para-Monika)
-
-[➤Añadir música personalizada](https://github.com/Slytharbez/Pruebas/wiki/3.A%C3%B1adir-m%C3%BAsica-personalizada)
-
-[➤Funcionamiento del NOU](https://github.com/Slytharbez/Pruebas/wiki/4.Mec%C3%A1nicas-del-NOU)
-
-[➤Instalación de spritepacks](https://github.com/Slytharbez/Pruebas/wiki/5.A%C3%B1adir-spritepacks)
-
-[➤Instalación de habitaciones](https://github.com/Slytharbez/Pruebas/wiki/6.-Instalaci%C3%B3n-de-habitaciones)
-
-[➤Instalación de submods](https://github.com/Slytharbez/Pruebas/wiki/7.-Instalaci%C3%B3n-de-submods)
+The wiki contains the following:
+* [Adding Custom Backgrounds](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds)
+* [Adding Custom Music](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Music)
+* [Adding Custom Songs to Piano](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs)
+* [Adding Decorations for Custom Backgrounds](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds)
+* [Adding Sprite Objects](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects)
+* [API Keys](https://github.com/Monika-After-Story/MonikaModDev/wiki/API-Keys)
