@@ -1,7 +1,7 @@
 En este wiki encontrarás información detallada sobre el funcionamiento del MAS, consultas, entre otros.
 
 Índice:
-* [Adding Custom Backgrounds](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds)
+* [Instalación del MAS](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds)
 * [Adding Custom Music](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Music)
 * [Adding Custom Songs to Piano](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs)
 * [Adding Decorations for Custom Backgrounds](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds)
