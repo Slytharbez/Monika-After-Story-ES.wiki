@@ -2,8 +2,8 @@ En este wiki encontrarás información detallada sobre el funcionamiento del MAS
 
 Índice:
 * [Instalación del MAS](https://github.com/Slytharbez/Pruebas/wiki/Instalaci%C3%B3n-del-MAS)
-* [Regalos que puedes darle a Monika](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Music)
-* [Añadir música personalizada](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs)
+* [Regalos que puedes darle a Monika](https://github.com/Slytharbez/Pruebas/wiki/Regalos-para-Monika)
+* [Añadir música personalizada](https://github.com/Slytharbez/Pruebas/wiki/A%C3%B1adir-m%C3%BAsica-personalizada)
 * [Funcionamiento del NOU](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds)
 * [Añadir spritepacks](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects)
 * [Añadir habitaciones extra](https://github.com/Monika-After-Story/MonikaModDev/wiki/API-Keys)
