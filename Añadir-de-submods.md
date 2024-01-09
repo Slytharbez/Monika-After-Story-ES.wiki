@@ -1,4 +1,4 @@
-Los submods son, en su mayoría, pequeñas modificaciones que se le añade al MAS para expandir su contenido, la temática de estos puede variar desde diálogos adicionales hasta poder tener citas con Monika, entre otros
+Los submods son, en su mayoría, pequeñas modificaciones que se le añade al MAS para expandir su contenido, la temática de estos puede variar desde diálogos adicionales hasta poder tener citas con Monika, entre otros.
 Se está trabajando en una mega recopilación de submods la cual será publicada en un futuro, pero puedes descargar algunos submods de "aquí"
 El proceso para instalar submods es muy simple, a continuación se mostrará cómo hacerlo
 
