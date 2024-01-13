@@ -1,6 +1,6 @@
 Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás luego de haber pasado "cierto tiempo" con ella, para verificar esto tendrás que dirigirte a la carpeta "characters" y revisar si tienes una nota, si es así léela para saber como añadir el NOU al MAS.
 
-##➤ Objetivo:
+## ➤ Objetivo:
 
 * El objetivo es jugar todas tus cartas antes de que Monika lo haga
 cada ronda te recompensa con cierta cantidad de puntos, esta depende de las cartas restantes en la mano de Monika.
@@ -11,7 +11,7 @@ cada ronda te recompensa con cierta cantidad de puntos, esta depende de las cart
 * Por defecto tú y Monika pueden reflejar algunas cartas de acción solo solo si la carta que tienen en mano coincide con el color de la carta que está en la mesa.
 * Por defecto sólo puedes jugar *roba 4* cuando no tienes cartas del color actual de la pila de descarte.
 
-##➤ Reglas de casa del NOU
+## ➤ Reglas de casa del NOU
 
 Las reglas de casa son aquellas que usan tú y Monika con el fin de darle sentido al juego y establecer todas las acciones que se puedan realizar asimismo hay algunas que se pueden cambiar y estas son: 
 
