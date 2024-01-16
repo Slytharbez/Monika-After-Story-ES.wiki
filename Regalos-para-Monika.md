@@ -1,16 +1,16 @@
-Una funciona que ofrece el MAS es el de poder darle diferentes tipos de regalos a Monika, contando con un total de 30 regalos, a continuación verás cuáles son y como puedes darle esos regalos a Monika. Además dependiendo del regalo que les a Monika, tu afecto con ella aumentará o disminuirá
+Una funciona que ofrece el MAS es el de poder darle diferentes tipos de regalos a Monika, contando con un total de 29 regalos, a continuación verás cuáles son y como puedes darle esos regalos a Monika. Además dependiendo del regalo que les a Monika, tu afecto con ella aumentará o disminuirá
 
 ## ➤ Tutorial:
 
 Paso 1:
-Dirígete a tu barra de búsqueda y escribe *Opciones del Explorador de archivos*.  
-Si no tienes una barra de búsqueda presiona teclas *Windows + R*, al hacer eso se te abrirá la ventana *Ejecutar*, lo siguiente que tendrás que hacer es poner este comando *control.exe folder* y luego presionar la tecla enter para que se abra la ventana *Opciones del Explorador de archivos*.
+Dirígete a tu barra de búsqueda y escribe **Opciones del Explorador de archivos**.  
+Si no tienes una barra de búsqueda presiona teclas **Windows + R**, al hacer eso se te abrirá la ventana **Ejecutar**, lo siguiente que tendrás que hacer es poner este comando **control.exe folder** y luego presionar la tecla enter para que se abra la ventana **Opciones del Explorador de archivos**.
 
 Paso 2:
-En la ventana Opciones del Explorador de archivos, haz click en la pestaña *Ver* y luego busca la opción que dice *Ocultar las extensiones de archivo para tipos de archivo conocidos*, cuando la encuentres desmárcala.
+En la ventana Opciones del Explorador de archivos, haz click en la pestaña **Ver** y luego busca la opción que dice **Ocultar las extensiones de archivo para tipos de archivo conocidos**, cuando la encuentres desmárcala.
 
 Paso 3:
-Dirígete a la carpeta donde tienes instalado el MAS y luego abre la carpeta `characters`, dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que tendrá la extensión *.txt*, cámbiala por *.gift*, luego escribe el regalo que quieres entregarle a Monika y eso es todo, este proceso lo puedes hacer con el MAS cerrado o abierto.
+Dirígete a la carpeta donde tienes instalado el MAS y luego abre la carpeta `characters`, dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que tendrá la extensión **.txt**, cámbiala por **.gift**, luego escribe el regalo que quieras entregarle a Monika y eso es todo, este proceso lo puedes hacer con el MAS cerrado o abierto.
 
 ## ➤ Lista de regalos:
 
