@@ -10,7 +10,8 @@ Ahora abre la carpeta `python-packages`, tanto de las habitaciones como la del M
 
 ➤ Paso 3:
 Abre la carpeta `mod_assets` de las habitaciones y también la del MAS, al hacerlo encontrarás 2 carpetas mas, una con el nombre `location` y otra con el nombre `monika`, primero abre la carpeta `location` de las habitaciones, luego copia o corta todas las carpetas que encuentres y pégalas dentro de la carpeta `location` del MAS.  
-Por último abre la carpeta `monika`, tanto la del MAS como la de las habitaciones, al hacer encontrarás otra carpeta con el nombre `t`, ábrela también, tanto la del MAS como la de las habitaciones, luego copia o corta todos los archivos que encuentres en la carpeta `t` de las habitaciones y pégalas dentro de la carpeta `t` del MAS.  
+Por último abre la carpeta `monika`, tanto la del MAS como la de las habitaciones, al hacer encontrarás otra carpeta con el nombre `t`, ábrela también, tanto la del MAS como la de las habitaciones, luego copia o corta todos los archivos que encuentres en la carpeta `t` de las habitaciones y pégalas dentro de la carpeta `t` del MAS. 
+ 
 ➤ Paso 4:
 Para finalizar abre la carpeta `lib` de las habitaciones y haz lo mismo en donde tengas instalado tu MAS, al hacer esto te encontrarás con 4 carpetas, para esta explicación se usará como ejemplo la carpeta `linux-x86_64`, ábrela y al hacerlo te encontrarás con una carpeta de nombre `lib`, repite este proceso en tu MAS y luego abre la carpeta `lib` al hacerlo te encontrarás con otra carpeta de nombre `python 2.7` ábrela también y repite este proceso en el MAS, por último copia o corta los archivos que encuentres y pégalos dentro de la carpeta de tu MAS, repite el mismo proceso para las demás carpetas.  
 Si hiciste todo correctamente y si es tu primera vez añadiendo habitaciones Monika será capaz de reconocerlas y te explicará como cambiar de habitación.
