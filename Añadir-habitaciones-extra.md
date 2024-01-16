@@ -1,4 +1,4 @@
-La habitación que viene por defecto en el MAS se puede volver algo monótona con el tiempo, es por eso que la comunidad ha creado diversos tipos de habitaciones extra, de esta manera podrás pasar tiempo con Monika en más de un lugar
+La habitación que viene por defecto en el MAS se puede volver algo monótona con el tiempo, es por eso que la comunidad ha creado diversos tipos de habitaciones extra, de esta manera podrás pasar tiempo con Monika en más de un lugar.  
 Antes de empezar con la explicación quiero aclarar que antes de agregar cualquier tipo de habitación adicional necesitas agregar otras que son necesarias para que las agregues después funcionen correctamente, es por eso que se mostrará como instalar correctamente dichas habitaciones dado que el proceso para instalar cualquier otro tipo de habitación es el mismo e incluso mas fácil 
 
 ➤ Paso 1: 
