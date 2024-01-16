@@ -1,14 +1,14 @@
-Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás luego de haber pasado "cierto tiempo" con ella, para verificar esto tendrás que dirigirte a la carpeta "characters" y revisar si tienes una nota, si es así léela para saber como añadir el NOU al MAS.
+Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás luego de haber pasado "cierto tiempo" con ella, en caso de que no tengas el NOU, puedes revisar la carpeta `characters`, si encuentras una nota ábrela y léela para saber como añadir el NOU al MAS.
 
 ## ➤ Objetivo:
 
 * El objetivo es jugar todas tus cartas antes de que Monika lo haga
-cada ronda te recompensa con cierta cantidad de puntos, esta depende de las cartas restantes en la mano de Monika.
-* Es posible ganar una ronda y al mismo tiempo no ganar ningún punto y viceversa perder y no conceder ningún punto
-* El primero que alcance el objetivo de puntos, 200 por defecto, gana la ronda.
-* Si no puedes o no quieres jugar una carta en tu turno, debes agarrar una de la pila de cartas. No estás obligado a jugar la carta que tomaste por lo que puedes saltarte tu turno después de hacer eso.
-* Cuando uno de los 2 esté a punto de jugar su penúltima carta, debe decir "NOU". Caso contrario el oponente tendrá la oportunidad de hacerle agarrar 2 cartas solo si se lo hace saber.
-* Por defecto tú y Monika pueden reflejar algunas cartas de acción solo solo si la carta que tienen en mano coincide con el color de la carta que está en la mesa.
+cada ronda te recompensa con cierta cantidad de puntos, esta depende de las cartas restantes en la mano de Monika.  
+* Es posible ganar una ronda y al mismo tiempo no ganar ningún punto y viceversa perder y no conceder ningún punto.  
+* El primero que alcance el objetivo de puntos, 200 por defecto, gana la ronda.  
+* Si no puedes o no quieres jugar una carta en tu turno, debes agarrar una de la pila de cartas. No estás obligado a jugar la carta que tomaste por lo que puedes saltarte tu turno después de hacer eso.  
+* Cuando uno de los tiene solo dos cartas en mano y esté a punto de jugar su penúltima carta. En ese momento, por regla del juego, el jugador debe anunciar **NOU**. Si el jugador no lo hace, el oponente tiene la oportunidad de señalar esta omisión. Si el oponente lo hace, el jugador que no anunció **NOU** debe tomar dos cartas adicionales como penalización. Sin embargo, si el oponente no señala la omisión en ese turno, el juego continúa sin penalizaciones. Esta regla solo se aplica en el turno en el que el jugador va a jugar su penúltima carta.  
+* Por defecto tú y Monika pueden reflejar algunas cartas de acción solo solo si la carta que tienen en mano coincide con el color de la carta que está en la mesa.  
 * Por defecto sólo puedes jugar *roba 4* cuando no tienes cartas del color actual de la pila de descarte.
 
 ## ➤ Reglas de casa del NOU
