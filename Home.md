@@ -10,3 +10,4 @@ El índice que se ha creado está hecho de manera que se siga todo el orden indi
 * [Añadir spritepacks](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-spritepacks)  
 * [Añadir habitaciones extra](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-habitaciones-extra)  
 * [Añadir submods](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-de-submods)  
+* [Preguntas frecuentes](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Preguntas-frecuentes)
