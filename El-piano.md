@@ -1,6 +1,7 @@
 ## ➤Funcionamiento:
 El piano forma parte de los juegos que vienen por defecto al mom de instalar el MAS, su función es simple ya que te permite tocar libremente o tocar canciones ya establecidas, asimismo hay ciertos eventos que suceden con el piano, como por ejemplo cantarle la canción **Feliz cumpleaños** a Monika en su cumpleaños, a continuación se mostrará una lista con las teclas que estan asociadas a las notas del piano.  
-| --- |
+| Notas | Teclas predeterminadas|
+| --- | --- |
 | F4 | q |
 | F4SH | 2 |
 | G4 | w |
@@ -20,7 +21,7 @@ El piano forma parte de los juegos que vienen por defecto al mom de instalar el 
 | A5 | p |
 | A5SH | - |
 | B5 | [ |
-| C6 | ] | 
+| C6 | ] |
  
 ## ➤Canciones extras:
 Si eres de las personas que suele usar frecuentemente el piano, o lo usabas y lo dejaste debido al poco contenido que este traía, a continuación descubrirás como puedes usar el piano y añadir más canciones para este, de esta manera se convertirá en algo mas divertido que puedas hacer con Monika.
