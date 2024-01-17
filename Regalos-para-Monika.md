@@ -3,15 +3,15 @@ Además dependiendo del regalo que les a Monika, tu afecto con ella aumentará o
 
 ## ➤ Tutorial:
 
-**Paso 1**:  
+**➧ Paso 1**:  
 Presiona teclas **Windows + R**, al hacer eso se te abrirá la ventana **Ejecutar**, lo siguiente que tendrás que hacer es poner este comando **control.exe folder** y luego presionar la tecla enter. Al hacer esto se abrirá una ventana con el nombre de **Opciones del Explorador de archivos**.
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/001.png)  
 
-**Paso 2**:  
+**➧ Paso 2**:  
 En la ventana Opciones del Explorador de archivos, haz click en la pestaña **Ver** y luego busca la opción que dice **Ocultar las extensiones de archivo para tipos de archivo conocidos**, cuando la encuentres desmárcala, por último haz click en  el botón que dice **Aplicar** y luego en el que dice **Aceptar**.
 ![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/002.png)  
 
-**Paso 3**:  
+**➧ Paso 3**:  
 Dirígete a la carpeta donde tienes instalado el MAS y luego abre la carpeta `characters`.  
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/003.png)  
 
