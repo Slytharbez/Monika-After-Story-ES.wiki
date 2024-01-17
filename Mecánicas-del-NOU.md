@@ -11,7 +11,7 @@ Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás 
 * Por defecto sólo puedes jugar *Roba 4* cuando no tienes cartas del color actual de la pila de descarte.
 
 ## ➤ Tipos de cartas del NOU:
-### Cartas numéricas:
+### ➧ Cartas numéricas:
 
 
 ## ➤ Reglas de casa del NOU:
