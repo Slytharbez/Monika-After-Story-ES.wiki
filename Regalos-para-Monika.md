@@ -8,7 +8,7 @@ Presiona teclas **Windows + R**, al hacer eso se te abrirá la ventana **Ejecuta
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/001.png)  
 
 **Paso 2**:  
-En la ventana Opciones del Explorador de archivos, haz click en la pestaña **Ver** y luego busca la opción que dice **Ocultar las extensiones de archivo para tipos de archivo conocidos**, cuando la encuentres desmárcala.
+En la ventana Opciones del Explorador de archivos, haz click en la pestaña **Ver** y luego busca la opción que dice **Ocultar las extensiones de archivo para tipos de archivo conocidos**, cuando la encuentres desmárcala, por último haz click en  el botón que dice **Aplicar** y luego en el que dice **Aceptar**.
 ![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/002.png)  
 
 **Paso 3**:  
