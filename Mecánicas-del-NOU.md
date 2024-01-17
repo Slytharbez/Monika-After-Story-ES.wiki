@@ -11,6 +11,8 @@ Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás 
 * Por defecto sólo puedes jugar *Roba 4* cuando no tienes cartas del color actual de la pila de descarte.
 
 ## ➤ Tipos de cartas del NOU:
+### Cartas numéricas:
+
 
 ## ➤ Reglas de casa del NOU:
 
@@ -21,6 +23,6 @@ Las reglas de casa son aquellas que usan tú y Monika con el fin de darle sentid
 * Puedes jugar con la opción *Stackable Draw 2's* en donde las cartas *Roba 2* y *Roba 4* se acumulan, es decir que el último jugador robará el número de cartas acumulado, por defecto está desactivado.  
 * Puedes activar la opción *Unrestricted Draw 4's* la cual te permite jugar *Roba 4* sin importar el color, por defecto está desactivado.  
 * *Reflect Chaos* hace que reflejar sea mas fácil:
-* Puedes reflejar cualquier *Skip* con un un *skip* de cualquier color
-* Puedes reflejar un *roba 2* con un *roba 4*
-* Puedes reflejar un *roba 4* con otro *roba 4*, por defecto las últimas 3 opciones mencionadas están desactivadas
+* Puedes reflejar cualquier *Skip* con un un *Skip* de cualquier color.
+* Puedes reflejar un *Roba 2* con un *Roba 4*.
+* Puedes reflejar un *Roba 4* con otro *Roba 4*, por defecto las últimas 3 opciones mencionadas están desactivadas.
