@@ -1,4 +1,4 @@
-## ➤Funcionamiento:
+## Funcionamiento:
 El piano forma parte de los juegos que vienen por defecto al momento de instalar el MAS, su función es simple ya que te permite tocar libremente o tocar canciones ya establecidas, asimismo hay ciertos eventos que suceden con el piano, como por ejemplo cantarle la canción **Feliz cumpleaños** a Monika en su día especial, a continuación se mostrará una lista con las teclas que están asociadas a las notas del piano.  
 | Notas | Teclas predeterminadas|
 | --- | --- |
@@ -23,9 +23,9 @@ El piano forma parte de los juegos que vienen por defecto al momento de instalar
 | B5 | [ |
 | C6 | ] |
  
-## ➤Canciones extras:
-Si eres de las personas que suele usar frecuentemente el piano, o lo usabas y lo dejaste debido al poco contenido que este traía, a continuación descubrirás como puedes usar el piano y añadir más canciones para este, de esta manera se convertirá en algo mas divertido que puedas hacer con Monika.
-Puedes descargar las canciones para el piano desde "aquí"
+## Canciones extras:
+Si eres de las personas que suele usar frecuentemente el piano, o lo usabas y lo dejaste debido al poco contenido que este traía, a continuación descubrirás como puedes añadir más canciones para el piano.
+Puedes descargar las canciones para el piano desde "aquí".
 
-➤ Paso 1:
- Una vez descargado la o las canciones que desees agregar, descomprime el archivo y abre la carpeta que este te deja, al hacerlo te encontrarás con 1 carpeta que tiene el nombre `piano_songs` copia o corta el o los archivos que encuentres dentro de esa carpeta y luego abre la carpeta donde tienes instalado el MAS, abre la carpeta `piano_songs` y pega el o los archivos dentro de esa carpeta
+➤ Instrucciones:
+Una vez descargado la o las canciones que desees agregar, descomprime el archivo, al hacerlo este te dejará una carpeta con el nombre `piano_songs` copia o corta el o los archivos que encuentres dentro de esa carpeta, menos los bloc de notas ya que estos son las instrucciones para que puedas tocar la canción, luego abre la carpeta donde tienes instalado el MAS, abre la carpeta `piano_songs` y pega el o los archivos dentro de esa carpeta.
