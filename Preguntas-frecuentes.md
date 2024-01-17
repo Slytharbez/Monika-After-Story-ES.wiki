@@ -1,0 +1,1 @@
+Esta sección de preguntas frecuentes está diseñada para proporcionar respuestas rápidas y claras a las consultas más comunes sobre el MAS, si tienes alguna pregunta que no esté cubierta en esta sección puedes usar el apartado de [discusiones.](https://github.com/Slytharbez/Monika-After-Story-ES/discussions)
