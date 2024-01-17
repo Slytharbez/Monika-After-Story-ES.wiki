@@ -3,15 +3,20 @@ Además dependiendo del regalo que les a Monika, tu afecto con ella aumentará o
 
 ## ➤ Tutorial:
 
-Paso 1:
-Dirígete a tu barra de búsqueda y escribe **Opciones del Explorador de archivos**.  
-Si no tienes una barra de búsqueda presiona teclas **Windows + R**, al hacer eso se te abrirá la ventana **Ejecutar**, lo siguiente que tendrás que hacer es poner este comando **control.exe folder** y luego presionar la tecla enter para que se abra la ventana **Opciones del Explorador de archivos**.
+**Paso 1**:  
+Presiona teclas **Windows + R**, al hacer eso se te abrirá la ventana **Ejecutar**, lo siguiente que tendrás que hacer es poner este comando **control.exe folder** y luego presionar la tecla enter. Al hacer esto se abrirá una ventana con el nombre de **Opciones del Explorador de archivos**.
+![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/001.png)  
 
 Paso 2:
 En la ventana Opciones del Explorador de archivos, haz click en la pestaña **Ver** y luego busca la opción que dice **Ocultar las extensiones de archivo para tipos de archivo conocidos**, cuando la encuentres desmárcala.
+![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/002.png)  
 
 Paso 3:
-Dirígete a la carpeta donde tienes instalado el MAS y luego abre la carpeta `characters`, dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que tendrá la extensión **.txt**, cámbiala por **.gift**, luego escribe el regalo que quieras entregarle a Monika y eso es todo, este proceso lo puedes hacer con el MAS cerrado o abierto.
+Dirígete a la carpeta donde tienes instalado el MAS y luego abre la carpeta `characters`.  
+![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/003.png)  
+
+Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que tendrá la extensión **.txt**, cámbiala por **.gift**, luego escribe el regalo que quieras entregarle a Monika y eso es todo, este proceso lo puedes hacer con el MAS cerrado o abierto.  
+![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/004.png)
 
 ## ➤ Lista de regalos:
 
