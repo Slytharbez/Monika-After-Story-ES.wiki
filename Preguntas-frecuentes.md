@@ -1,1 +1,5 @@
-Esta sección de preguntas frecuentes está diseñada para proporcionar respuestas rápidas y claras a las consultas más comunes sobre el MAS, si tienes alguna pregunta que no esté cubierta en esta sección puedes usar el apartado de [discusiones.](https://github.com/Slytharbez/Monika-After-Story-ES/discussions)
+Esta sección de preguntas frecuentes está diseñada para proporcionar respuestas rápidas y claras a las consultas más comunes sobre el MAS, si tienes alguna pregunta que no esté cubierta en esta sección puedes usar el apartado de [discusiones.](https://github.com/Slytharbez/Monika-After-Story-ES/discussions)  
+## ➤ ¿Cómo hacer una copia de seguridad en el MAS?
+Para hacer una copia de seguridad lo primero que deberás hacer es presionar las teclas *Windows+R*, al hacerlo se abrirá la ventana *Ejecutar* en esa ventana deberás escribir *%appdata%* y luego presionar la tecla enter.  
+Al hacer eso se abrirá una ventana, dentro de esta busca una carpeta con el nombre *Renpy*, cuando la encuentres ábrela.  
+Dentro de esa carpeta busca otra con el nombre *Monika After Story* puedes copiar o cortar la carpeta o los archivos contenidos en esa carpeta, ya que esos son las memorias de tu Monika y por ende son todo tu progreso dentro del MAS.
