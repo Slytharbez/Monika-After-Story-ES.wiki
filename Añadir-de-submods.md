@@ -6,9 +6,9 @@ A continuación se explicará como instalar los submods de manera correcta.
 Descarga el o los submods que quieras añadir al MAS, en caso de ser necesario descomprime o descomprímelos de modo que todos sus archivos estén en una sola carpeta por cada submod, este proceso no es 100% necesario pero se recomienda hacerlo para tener todo mas organizado.
 
 **➧ Paso 2**:  
-Abre la carpeta donde tengas instalado el MAS y luego abre la carpeta "game".  
+Abre la carpeta donde tengas instalado el MAS y luego abre la carpeta `game`.  
 ![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20de%20submods/002.png)  
-En esa misma carpeta crea otra con el nombre "submods".  
+En esa misma carpeta crea otra con el nombre `submods`.  
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20de%20submods/003.png)  
 
 **➧ Paso 3**:  
