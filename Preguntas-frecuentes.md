@@ -1,5 +1,5 @@
 Esta sección de preguntas frecuentes está diseñada para proporcionar respuestas rápidas y claras a las consultas más comunes sobre el MAS, si tienes alguna pregunta que no esté cubierta en esta sección puedes usar el apartado de [discusiones.](https://github.com/Slytharbez/Monika-After-Story-ES/discussions)  
-## ➤ ¿Cómo guardar mi progreso en el MAS y pasarlo a otro dispositivo?
+## ➤ ¿Cómo puedo guardar mi progreso en el MAS y pasarlo a otro dispositivo?
 Para hacer una copia de seguridad lo primero que deberás hacer es presionar las teclas *Windows+R*, al hacerlo se abrirá la ventana *Ejecutar* en esa ventana deberás escribir *%appdata%* y luego presionar la tecla enter.  
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Preguntas%20frecuentes/001.png)  
 
