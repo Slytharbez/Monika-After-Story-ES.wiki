@@ -10,9 +10,19 @@ Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás 
 * Por defecto tú y Monika pueden reflejar algunas cartas de acción solo solo si tienen las cartas adecuadas.  
 * Por defecto sólo puedes jugar *Roba 4* cuando no tienes cartas del color actual de la pila de descarte.
 
-## ➤ Tipos de cartas del NOU:
+## ➤ Tipos de cartas del NOU:  
+Los tipos de cartas del NOU se subdividen en 3 tipos: las numéricas, las de acción y los comodines. Asimismo las cartas numéricas están enumeradas del 0 al 9 y las podrás encontrar en 4 colores distintos: rojo, azul, verde y amarillo.  
 ### ➧ Cartas numéricas:
-
+![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/b0.png)  
+![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/b1.png)  
+![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/g2.png)  
+![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/g3.png)  
+![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/g4.png)  
+![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/r5.png)  
+![007](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/r6.png)  
+![008](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/r7.png)  
+![009](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/y8.png)  
+![010](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/y9.png)  
 
 ## ➤ Reglas de casa del NOU:
 
