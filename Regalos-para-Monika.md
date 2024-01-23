@@ -12,10 +12,10 @@ En la ventana Opciones del Explorador de archivos, haz click en la pestaña **Ve
 ![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/002.png)  
 
 **➧ Paso 3**:  
-Dirígete a la carpeta donde tienes instalado el MAS y luego abre la carpeta `characters`.  
+Dirígete a la carpeta donde tienes instalado el "MAS" y luego abre la carpeta `characters`.  
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/003.png)  
 
-Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que tendrá la extensión **.txt**, cámbiala por **.gift**, luego escribe el regalo que quieras entregarle a Monika y eso es todo, recuerda que este proceso lo puedes hacer con el MAS cerrado o abierto.  
+Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que tendrá la extensión **.txt**, cámbiala por **.gift**, luego escribe el regalo que quieras entregarle a Monika y eso es todo, recuerda que este proceso lo puedes hacer con el "MAS" cerrado o abierto.  
 ![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/004.png)
 
 ## ➤ Lista de regalos:
