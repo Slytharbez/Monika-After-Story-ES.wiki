@@ -1,12 +1,13 @@
-La habitación que viene por defecto en el MAS se puede volver algo monótona con el tiempo, es por eso que gracias esta maravillosa comunidad ha creado diversos tipos de habitaciones extra, de esta manera podrás pasar tiempo con Monika en más de un lugar.  
-Antes de empezar con la explicación quiero aclarar que antes de agregar cualquier tipo de habitación adicional necesitas agregar otras que son necesarias para que las agregues después funcionen correctamente, es por eso que se mostrará como instalar correctamente dichas habitaciones dado que el proceso para instalar cualquier otro tipo de habitación es el mismo e incluso mas fácil. 
+El aula espacial que viene por defecto en el "MAS" se puede volver algo monótona con el tiempo, es por eso que esta maravillosa comunidad ha creado diversos tipos de habitaciones extra, de esta manera podrás pasar tiempo con Monika en más de un solo lugar.  
+
+Antes de empezar con la explicación quiero aclarar que antes de agregar cualquier tipo de habitación adicional necesitas agregar otras que son necesarias para que las demas habitaciones después funcionen correctamente, es por eso que se mostrará como instalar correctamente dichas habitaciones dado que el proceso para instalar cualquier otro tipo de habitación es el mismo e incluso mas fácil. 
 
 **➧ Paso 1**:  
 El primer paso será descargar "estas habitaciones" luego de eso descomprime el archivo, este te dejará una carpeta, ábrela y al hacer eso te encontrarás con 2 carpetas, una con el nombre `game` y otra con el nombre `lib` primero abre la carpeta `game` al hacerlo encontrarás 3 carpetas más: `submods`, `python-packages` y `mod_assets`
-Abre la carpeta donde tengas el MAS instalado y luego abre la carpeta `game`, por último abre la carpeta `submods` de las habitaciones y luego abre la carpeta `submods` del MAS, en caso de que no tengas una carpeta `submods` puedes crearla, al hacerlo te encontrarás con una carpeta con el nombre "locator selector", cópiala o córtala dentro de la carpeta `submods` de tu MAS.
+Abre la carpeta donde tengas el "MAS" instalado y luego abre la carpeta `game`, por último abre la carpeta `submods` de las habitaciones y luego abre la carpeta `submods` del MAS, en caso de que no tengas una carpeta `submods` puedes crearla, al hacerlo te encontrarás con una carpeta con el nombre "locator selector", cópiala o córtala dentro de la carpeta `submods` de tu MAS.
 
 **➧ Paso 2**:  
-Ahora abre la carpeta `python-packages`, tanto de las habitaciones como la del MAS, al hacerlo encontrarás otra carpeta con el nombre `certifici`, ábrela y copia o corta los archivos y luego pégalos dentro de la carpeta `certifici` de tu MAS.
+Ahora abre la carpeta `python-packages`, tanto de las habitaciones como la del "MAS", al hacerlo encontrarás otra carpeta con el nombre `certifici`, ábrela y copia o corta los archivos y luego pégalos dentro de la carpeta `certifici` de tu MAS.
 
 **➧ Paso 3**:  
 Abre la carpeta `mod_assets` de las habitaciones y también la del MAS, al hacerlo encontrarás 2 carpetas mas, una con el nombre `location` y otra con el nombre `monika`, primero abre la carpeta `location` de las habitaciones, luego copia o corta todas las carpetas que encuentres y pégalas dentro de la carpeta `location` del MAS.  
