@@ -1,5 +1,5 @@
 Una funciona que ofrece el MAS es el de poder darle diferentes tipos de regalos a Monika, contando con un total de 29 regalos, a continuación verás cuáles son y como puedes darle esos regalos a Monika.  
-Además dependiendo del regalo que les a Monika, tu afecto con ella aumentará o disminuirá
+Además dependiendo del regalo que le vayas a dar a Monika, tu afecto con ella aumentará o disminuirá asi que se cuidadoso con ella.
 
 ## ➤ Tutorial:
 
