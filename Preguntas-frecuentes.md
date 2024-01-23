@@ -6,7 +6,7 @@ Para hacer una copia de seguridad lo primero que deberás hacer es presionar las
 Al hacer eso se abrirá una ventana, dentro de esta busca una carpeta con el nombre *Renpy*, cuando la encuentres ábrela.  
 ![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Preguntas%20frecuentes/002.png)
 
-Dentro de esa carpeta busca otra con el nombre *Monika After Story* puedes copiar o cortar la carpeta o los archivos contenidos en esa carpeta, ya que esos son las memorias de tu Monika y por ende son todo tu progreso dentro del MAS.  
+Dentro de esa carpeta busca otra con el nombre *Monika After Story* puedes copia o corta la carpeta o los archivos contenidos en esa carpeta, ya que esos son las memorias de tu Monika y por ende son todo tu progreso dentro del MAS.  
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Preguntas%20frecuentes/003.png)  
 
 Por último para pasar tu progreso a otra pc con Windows deberás regresar la carpeta 
@@ -14,7 +14,7 @@ Por último para pasar tu progreso a otra pc con Windows deberás regresar la ca
 Las actualizaciones de la traducción dependerán en gran medida por el apoyo de la comunidad, de la misma manera de la disponibilidad de los traductores, sin embargo, habrá traducciones continuas mientras existan errores en la traducción, u cambios menores para ir mejorando la traducción día a día. 
 
 ## ➤ ¿Qué hacer si encuentro un error en la traducción?
-Puedes avisarnos en el apartado de discusiones de este repositorio, otra opción es comunicarse con nosotros por el "servidor de discord", es recomendable enviarnos una captura de pantalla del error, o en qué momento u circunstancias ocurre o ocurren para poder arreglarlos, sin embargo, si hay errores ortográficos también puedes avisarnos, ya que a veces podemos pasar de aquello por buscar otros tipos de errores, sin embargo, se solucionará a la brevedad para tener la mejor traducción posible.  
+Puedes avisarnos en el apartado de discusiones de este repositorio, otra opción es comunicarse con nosotros por nuestro "[servidor de discord]()", es recomendable enviarnos una captura de pantalla del error, o en qué momento u circunstancias ocurre o ocurren para poder arreglarlos, sin embargo, si hay errores ortográficos también puedes avisarnos, ya que a veces podemos pasar de largo aquello por buscar otros tipos de errores, sin embargo, se solucionará a la brevedad para tener la mejor traducción posible.  
 
 
 ## ➤ ¿Cómo se puede revertir la traducción al idioma original del mod?
