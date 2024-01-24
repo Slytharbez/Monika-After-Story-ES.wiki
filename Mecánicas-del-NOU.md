@@ -13,7 +13,7 @@ Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás 
 ## ➤ Tipos de cartas del NOU:  
 Los tipos de cartas del NOU se subdividen en 3 tipos: las numéricas, las de acción y los comodines. Asimismo las cartas numéricas y las de acción estarán disponibles en 4 colores, los cuales son: rojo, azul, verde y amarillo.  
 ### ➧ Cartas numéricas:  
-Las cartas numéricas, como su nombre lo indica, son aquellas que poseen un número que está entre 0 y 9, este grupo de cartas están en los 4 colores, azul, verde, rojo y amarillo.  
+Las cartas numéricas, como su nombre lo indica, son aquellas que poseen un número, el cual está entre 0 y 9, este grupo de cartas están en los 4 colores, azul, verde, rojo y amarillo.  
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/b0.png)
 ![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/b1.png)
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/g2.png)
