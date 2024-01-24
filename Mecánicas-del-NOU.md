@@ -26,8 +26,9 @@ Las cartas numéricas, como su nombre lo indica, son aquellas que poseen un núm
 ![010](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/y9.png)  
 
 ### ➧ Cartas de acción:  
-A diferencia de las cartas numéricas las cartas de acción tienen un efecto al momento de ser jugadas a continuación se mostrará cuáles son las cartas y sus efectos.  
-* **Roba 2**  
+A diferencia de las cartas numéricas las cartas de acción tienen un efecto al momento de ser jugadas asimismo estas cartas están disponibles en los 4 colores mencionados anteriormente por lo que para jugar una de estas cartas, el color la carta que se encuentre en la mesa, incluso si es un comodín, deberá coincidir con el de la carta de acción.  
+* **Roba 2:**  
+Al jugar esta carta el oponente deberá agarrar 2 cartas de la pila. Esta carta se puede reflejar por lo que si el oponente tiene otro **roba 2** podrá jugar la carta, haciendo que el jugador agarre 2 cartas, sin embargo si el jugador tiene otro **roba 2** podrá jugarlo también haciendo que el oponente agarre 2 cartas, este proceso puede continuar hasta que uno de los dos no tenga un **roba 2** para jugar.  
 
 ## ➤ Reglas de casa del NOU:
 
