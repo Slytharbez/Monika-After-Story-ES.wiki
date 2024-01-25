@@ -27,7 +27,6 @@ Las cartas numéricas, como su nombre lo indica, son aquellas que poseen un núm
 ![010](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/y9.png)  
 
 ### ➧ Cartas de acción:  
-
 A diferencia de las cartas numéricas las cartas de acción tienen un efecto al momento de ser jugadas asimismo estas cartas están disponibles en los 4 colores mencionados anteriormente por lo que para jugar una de estas cartas, el color la carta que se encuentre en la mesa, incluso si es un comodín, deberá coincidir con el de la carta de acción.  
 
 * **Roba 2:**  
@@ -38,7 +37,6 @@ Al jugar esta carta el oponente deberá agarrar 2 cartas de la pila. Esta carta 
 ![013](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/rd2.png)
 ![014](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/yd2.png)
 * **Carta de reversa:** 
-
 Al jugar esta carta el juego se cambia el sentido del juego. Si el juego iba hacia la derecha ahora ira a la izquierda y viceversa. En este caso al estar jugando solo con monika, al tirarla el jugador tendra un turno extra, se puede contrarrestar con otra carta reversa de cualquier color.
 
 ![015](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/br.png)
@@ -46,7 +44,6 @@ Al jugar esta carta el juego se cambia el sentido del juego. Si el juego iba hac
 ![017](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/rr.png)
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/yr.png) 
 * **Carta de bloqueo:** 
-
 Al jugarse esta carta el siguiente jugador a tirar pierde el turno, se puede contrarrestar esta carta al jugarse otra carta de bloqueo de cualquier color.
 
 ![015](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/bs.png)
@@ -58,13 +55,11 @@ Al jugarse esta carta el siguiente jugador a tirar pierde el turno, se puede con
 
 A diferencia de las cartas de color (numéricas y de acción) estas se pueden ocupar en cualquier color. Estas pueden de cambiar el color de las cartas en juego.
 * **Comodín:**
-
 Esta carta coincide con todos los colores. con esta carta puedes cambiar el color de la carta del juego. Ejemplo si el jugador tira esta carta y la carta anterior fue una carta amarilla entonces puede decidir si cambiar el rumbo del juego con otro color de carta (rojo, azul, verde).
 
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wcc.png)
 
 * **Comodín +4:**
-
 al jugar esta carta tienes que decir un color a eleccion si el jugador no tiene una carta para reflejar (carta de roba +2 de cualquier color) esta tiene que tomar 4 cartas de lo contrario si se tiene la carta para reflejar el jugador que tiro el +4 tendrá que tomar 2 cartas.
 
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wd4.png)
