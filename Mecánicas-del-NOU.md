@@ -30,7 +30,18 @@ Las cartas numéricas, como su nombre lo indica, son aquellas que poseen un núm
 A diferencia de las cartas numéricas las cartas de acción tienen un efecto al momento de ser jugadas asimismo estas cartas están disponibles en los 4 colores mencionados anteriormente por lo que para jugar una de estas cartas, el color la carta que se encuentre en la mesa, incluso si es un comodín, deberá coincidir con el de la carta de acción.  
 * **Roba 2:**  
 Al jugar esta carta el oponente deberá agarrar 2 cartas de la pila. Esta carta se puede reflejar por lo que si el oponente tiene otro **roba 2** podrá jugar la carta, haciendo que el jugador agarre 2 cartas, sin embargo si el jugador tiene otro **roba 2** podrá jugarlo también haciendo que el oponente agarre 2 cartas, este proceso puede continuar hasta que uno de los dos no tenga un **roba 2** para jugar.  
+![011](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/bd2.png)
+![012](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/gd2.png)
+![013](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/rd2.png)
+![014](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/yd2.png)
+* **carta de reversa:** 
+Al jugar esta carta el juego se cambia el sentido del juego. si el juego iba hacia la derecha ahora ira a la izquierda y viceversa. En este caso al estar jugando solo con monika, al tirarla el jugador tendra un turno extra, se puede contrarrestar con otra carta reversa de cualquier color
+* **carta de bloqueo:** 
+al jugarse esta carta el siguiente jugador a tirar pierde el turno, se puede contrarrestar esta carta al jugarse otra igual del mismo o de otro color 
 
+### ➧ Comodines:
+* **comodin:**
+esta carta coincide con todos los colores. A
 ## ➤ Reglas de casa del NOU:
 
 Las reglas de casa son aquellas que usan tú y Monika con el fin de darle sentido al juego y establecer todas las acciones que se puedan realizar, asimismo hay algunas que se pueden cambiar y estas son: 
