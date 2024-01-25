@@ -38,7 +38,7 @@ Al jugar esta carta el oponente deberá agarrar 2 cartas de la pila. Esta carta 
 ![012](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/gd2.png)
 ![013](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/rd2.png)
 ![014](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/yd2.png)
-* **carta de reversa:** 
+* **Carta de reversa:** 
 
 Al jugar esta carta el juego se cambia el sentido del juego. Si el juego iba hacia la derecha ahora ira a la izquierda y viceversa. En este caso al estar jugando solo con monika, al tirarla el jugador tendra un turno extra, se puede contrarrestar con otra carta reversa de cualquier color
 
@@ -46,7 +46,7 @@ Al jugar esta carta el juego se cambia el sentido del juego. Si el juego iba hac
 ![016](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/gr.png)
 ![017](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/rr.png)
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/yr.png) 
-* **carta de bloqueo:** 
+* **Carta de bloqueo:** 
 
 Al jugarse esta carta el siguiente jugador a tirar pierde el turno, se puede contrarrestar esta carta al jugarse otra carta de bloqueo de cualquier coloe
 
@@ -56,7 +56,7 @@ Al jugarse esta carta el siguiente jugador a tirar pierde el turno, se puede con
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/ys.png) 
 
 ### ➧ Comodines:
-* **comodin:**
+* **Comodin:**
 
 esta carta coincide con todos los colores. A
 
