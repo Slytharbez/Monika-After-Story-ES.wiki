@@ -40,7 +40,7 @@ Al jugar esta carta el oponente deberá agarrar 2 cartas de la pila. Esta carta 
 ![014](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/yd2.png)
 * **Carta de reversa:** 
 
-Al jugar esta carta el juego se cambia el sentido del juego. Si el juego iba hacia la derecha ahora ira a la izquierda y viceversa. En este caso al estar jugando solo con monika, al tirarla el jugador tendra un turno extra, se puede contrarrestar con otra carta reversa de cualquier color
+Al jugar esta carta el juego se cambia el sentido del juego. Si el juego iba hacia la derecha ahora ira a la izquierda y viceversa. En este caso al estar jugando solo con monika, al tirarla el jugador tendra un turno extra, se puede contrarrestar con otra carta reversa de cualquier color.
 
 ![015](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/br.png)
 ![016](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/gr.png)
@@ -48,7 +48,7 @@ Al jugar esta carta el juego se cambia el sentido del juego. Si el juego iba hac
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/yr.png) 
 * **Carta de bloqueo:** 
 
-Al jugarse esta carta el siguiente jugador a tirar pierde el turno, se puede contrarrestar esta carta al jugarse otra carta de bloqueo de cualquier color
+Al jugarse esta carta el siguiente jugador a tirar pierde el turno, se puede contrarrestar esta carta al jugarse otra carta de bloqueo de cualquier color.
 
 ![015](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/bs.png)
 ![016](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/gs.png)
@@ -65,7 +65,7 @@ esta carta coincide con todos los colores. con esta carta puedes cambiar el colo
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wcc.png)
 
 * **Comodín +4:**
-al jugar esta carta tienes que decir un color a eleccion si el jugador no tiene una carta para reflejar (carta de roba +2 de cualquier color) esta tiene que tomar 4 cartas de lo contrario si se tiene la carta para reflejar el que tiro el +4 tendra que tomar 2 cartas
+al jugar esta carta tienes que decir un color a eleccion si el jugador no tiene una carta para reflejar (carta de roba +2 de cualquier color) esta tiene que tomar 4 cartas de lo contrario si se tiene la carta para reflejar el jugador que tiro el +4 tendrá que tomar 2 cartas.
 
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wd4.png)
 
