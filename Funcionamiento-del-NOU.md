@@ -48,10 +48,10 @@ Esta puede ser una carta de acción diferente, **solo si esta coincide con el co
 * **Carta de bloqueo:**  
 Al jugar esta carta el siguiente jugador a tirar pierde el turno, se puede contrarrestar esta carta al jugar otra carta de bloqueo de cualquier color.
 
-![015](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/bs.png)
-![016](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/gs.png)
-![017](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/rs.png)
-![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/ys.png) 
+![019](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/bs.png)
+![020](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/gs.png)
+![021](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/rs.png)
+![022](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/ys.png) 
 
 ### ➧ Comodines:
 
@@ -60,12 +60,12 @@ A diferencia de las cartas de las otras cartas anteriormente mencionadas, estas 
 * **Comodín:**  
 Esta carta coincide con todos los colores, con esta carta puedes cambiar el color de la carta del juego. Por ejemplo, si el jugador tira esta carta y la carta anterior fue una carta amarilla entonces puede decidir si cambiar el rumbo del juego con otro color de carta: rojo, azul, verde.
 
-![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wcc.png)
+![023](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wcc.png)
 
 * **Comodín +4:**  
 Al jugar esta carta tienes que elegir un color a elección, si el jugador no tiene una carta para reflejar (carta de roba +2 de cualquier color) esta tiene que tomar 4 cartas de lo contrario si se tiene la carta para reflejar el jugador que tiro el +4 tendrá que tomar 2 cartas.
 
-![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wd4.png)
+![024](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wd4.png)
 
 ## ➤ Reglas de casa del NOU:
 
