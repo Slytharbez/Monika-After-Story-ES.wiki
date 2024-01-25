@@ -60,11 +60,12 @@ Al jugarse esta carta el siguiente jugador a tirar pierde el turno, se puede con
 A diferencia de las cartas de color (numéricas y de acción) estas se pueden ocupar en cualquier color. Estas pueden de cambiar el color de las cartas en juego.
 * **Comodín:**
 
-esta carta coincide con todos los colores. con esta carta puedes cambiar el color de la carta del juego.
+Esta carta coincide con todos los colores. con esta carta puedes cambiar el color de la carta del juego. Ejemplo si el jugador tira esta carta y la carta anterior fue una carta amarilla entonces puede decidir si cambiar el rumbo del juego con otro color de carta (rojo, azul, verde).
 
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wcc.png)
 
 * **Comodín +4:**
+
 al jugar esta carta tienes que decir un color a eleccion si el jugador no tiene una carta para reflejar (carta de roba +2 de cualquier color) esta tiene que tomar 4 cartas de lo contrario si se tiene la carta para reflejar el jugador que tiro el +4 tendrá que tomar 2 cartas.
 
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wd4.png)
