@@ -4,7 +4,7 @@ El índice que se ha creado está hecho de manera que se siga todo el orden indi
 Índice:
 * [Instalación del MAS](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Instalaci%C3%B3n-del-MAS)  
 * [Regalos que puedes darle a Monika](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Regalos-para-Monika)  
-* [Funcionamiento del NOU](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Mec%C3%A1nicas-del-NOU)  
+* [Funcionamiento del NOU](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Funcionamiento-del-NOU)  
 * [El piano](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/El-piano)  
 * [Añadir música personalizada](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-m%C3%BAsica-personalizada)  
 * [Añadir spritepacks](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-spritepacks)  
