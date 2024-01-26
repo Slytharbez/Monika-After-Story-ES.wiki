@@ -15,16 +15,16 @@ Los tipos de cartas del NOU se subdividen en 3 tipos: las numéricas, las de acc
 ### ➧ Cartas numéricas:  
 Las cartas numéricas, como su nombre lo indica, son aquellas que poseen un número, el cual está entre 0 y 9 asimismo las cartas numéricas, como se mencionó anteriormente, se encuentran disponibles en los 4 colores: azul, verde, rojo y amarillo. Estas cartas no tienen ningún efecto al momento de ser jugadas.   
 
-![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/b0.png)
-![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/b1.png)
-![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/g2.png)
-![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/g3.png)
-![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/g4.png)
-![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/r5.png)
-![007](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/r6.png)
-![008](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/r7.png)
-![009](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/y8.png)
-![010](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/y9.png)  
+![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/b0.png)
+![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/b1.png)
+![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/g2.png)
+![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/g3.png)
+![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/g4.png)
+![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/r5.png)
+![007](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/r6.png)
+![008](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/r7.png)
+![009](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/y8.png)
+![010](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/y9.png)  
 
 ### ➧ Cartas de acción:  
 A diferencia de las cartas numéricas las cartas de acción tienen un efecto al momento de ser jugadas, asimismo estas cartas están disponibles en los 4 colores mencionados anteriormente, para jugar una de estas cartas el color de la carta que se encuentre en la mesa, incluso si es un comodín, no necesariamente deberá coincidir con el de la carta de acción. Sin embargo hay ciertas condiciones que se explicarán a detalle a continuación.  
