@@ -30,8 +30,8 @@ Puedes descargar las canciones para el piano desde "aquí".
 **➧ Instrucciones**:  
 Una vez descargado la o las canciones que desees agregar, descomprime el archivo, al hacerlo este te dejará una carpeta con el nombre `piano_songs` copia o corta el o los archivos que encuentres dentro de esa carpeta, menos los bloc de notas ya que estos son las instrucciones para que puedas tocar la canción, luego abre la carpeta donde tienes instalado el MAS, abre la carpeta `piano_songs` y pega el o los archivos dentro de esa carpeta.
 
-[000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20piano/001.png)
+![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20piano/001.png)
 
-[001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20piano/002.png)
+![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20piano/002.png)
 
-[002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20piano/003.png)
+![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20piano/003.png)
