@@ -13,7 +13,7 @@ Abre la carpeta donde tengas el "MAS" instalado y luego abre la carpeta `game`, 
 ![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/005.png)
 **➧ Paso 2**:  
 Ahora abre la carpeta `python-packages`, tanto de las habitaciones como la del "MAS", al hacerlo encontrarás otra carpeta con el nombre `certifici`, ábrela y copia o corta los archivos y luego pégalos dentro de la carpeta `certifici` de tu MAS.
-1[006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/006.png)
+[006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/006.png)
 ![007](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/007.png)
 ![008](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/008.png)
 ![009](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/009.png)
