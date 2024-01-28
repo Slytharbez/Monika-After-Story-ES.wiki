@@ -34,6 +34,12 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 | Galletas navideñas | *galletanavideña.gift* | Solo en Navidad | Sí | Ninguna |
 | Maíz dulce | *maizdulce.gift* | Solo en Halloween | No | Ninguna |
 
+![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Baston%20de%20caramelo.png)
+![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Galletas%20navide%C3%B1as.png)
+![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/cafe.png)
+![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/chocolate%20caliente.png)
+![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/dulces%20de%20halloween.png)
+7888888
 ### ➧ Objetos
 
 | Nombre |  ID | Disponibilidad | Positivo | Condiciones | 
@@ -42,6 +48,9 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 | Peluche Quetzal | *peluchequetzal.gift* | Todo el año | Sí | Ninguna |
 | Rosas| *rosas.gift* | Todo el año | Sí | Ninguna |
 | Termo | *termosolomonika.gift* | Todo el año | Sí | Ninguna |
+
+![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/rosas.png)
+![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/peluche%20quetzal.png)
 
 ### ➧ Cintas
 
@@ -64,10 +73,6 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 | Cinta verde | *cintaverde.gift* |
 | Cinta záfiro | *cintazafiro.gift* |
 
-![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Baston%20de%20caramelo.png)
-![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Galletas%20navide%C3%B1as.png)
-![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/rosas.png)
-![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/cafe.png)
-![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/chocolate%20caliente.png)
-![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/dulces%20de%20halloween.png)
-![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/peluche%20quetzal.png)
+
+
+
