@@ -66,7 +66,7 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 
 ![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Baston%20de%20caramelo.png)
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Galletas%20navide%C3%B1as.png)
-![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Rosa.png)
+![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/rosas.png)
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/cafe.png)
 ![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/chocolate%20caliente.png)
 ![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/dulces%20de%20halloween.png)
