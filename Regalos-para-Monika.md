@@ -5,6 +5,7 @@ Además dependiendo del regalo que le vayas a dar a Monika, tu afecto con ella a
 
 **➧ Paso 1**:  
 Presiona teclas **Windows + R**, al hacer eso se te abrirá la ventana **Ejecutar**, lo siguiente que tendrás que hacer es poner este comando **control.exe folders** y luego presionar la tecla enter. Al hacer esto se abrirá una ventana con el nombre de **Opciones del Explorador de archivos**.
+
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/001.png)  
 
 **➧ Paso 2**:  
@@ -39,7 +40,6 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/cafe.png)
 ![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/chocolate%20caliente.png)
 ![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/dulces%20de%20halloween.png)
-7888888
 ### ➧ Objetos
 
 | Nombre |  ID | Disponibilidad | Positivo | Condiciones | 
