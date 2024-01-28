@@ -22,7 +22,7 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 
 ### ➧ Consumibles
 
-| Nombre |  ID | Disponibilidad | Bueno | Condiciones | 
+| Nombre |  ID | Disponibilidad | Positivo | Condiciones | 
 | ------ | ------ | ------ | ------ | ------ |
 | Bastón de caramelo | *bastoncaramelo.gift* | Solo en Navidad | Sí | Ninguna |
 | Café | *cafe.gift* | Todo el año | Sí | Ninguna |
@@ -36,7 +36,7 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 
 ### ➧ Objetos
 
-| Nombre |  ID | Disponibilidad | Bueno | Condiciones | 
+| Nombre |  ID | Disponibilidad | Positivo | Condiciones | 
 | ------ | ------ | ------ | ------ | ------ |
 | Anillo de promesa | *anillopromesa.gift* | Todo el año | Sí | Tener al menos 400 de afecto |
 | Peluche Quetzal | *peluchequetzal.gift* | Todo el año | Sí | Ninguna |
