@@ -6,7 +6,7 @@ Antes de empezar con la explicación quiero aclarar que antes de agregar cualqui
 El primer paso será descargar "estas habitaciones" luego de eso descomprime el archivo, este te dejará una carpeta  
 ![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/000.png)  
 
-Ábrela y al hacer eso te encontrarás con 2 carpetas, una con el nombre `game` y otra con el nombre `lib`  
+Ábrela y al hacer eso te encontrarás con 2 carpetas, una con el nombre `game` y otra con el nombre `lib`      
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/001.png)  
 
 Primero abre la carpeta `game` al hacerlo encontrarás 3 carpetas más: `submods`, `python-packages` y `mod_assets`  
@@ -41,12 +41,23 @@ Al hacerlo encontrarás 2 carpetas mas, una con el nombre `location` y otra con 
 Luego copia o corta todas las carpetas que encuentres y pégalas dentro de la carpeta `location` del MAS  
 ![011](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/011.png)  
 
-Por último abre la carpeta `monika`, tanto la del MAS como la de las habitaciones, al hacer encontrarás otra carpeta con el nombre `t`  
+Por último abre la carpeta `monika`, tanto la del MAS como la de las habitaciones, al hacerlo te encontrarás con otra carpeta con el nombre `t`  
 ![012](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/012.png)  
 
 Abre esa carpeta, tanto la del MAS como la de las habitaciones, luego copia o corta todos los archivos que encuentres en la carpeta `t` de las habitaciones y pégalas dentro de la carpeta `t` del MAS  
 ![013](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/013.png)  
 
 **➧ Paso 4**:  
-Para finalizar abre la carpeta `lib` de las habitaciones y haz lo mismo en donde tengas instalado tu MAS, al hacer esto te encontrarás con 4 carpetas, para esta explicación se usará como ejemplo la carpeta `linux-x86_64`, ábrela y al hacerlo te encontrarás con una carpeta de nombre `lib`, repite este proceso en tu MAS y luego abre la carpeta `lib` al hacerlo te encontrarás con otra carpeta de nombre `python 2.7` ábrela también y repite este proceso en el MAS, por último copia o corta los archivos que encuentres y pégalos dentro de la carpeta de tu MAS, repite el mismo proceso para las demás carpetas.  
+Para finalizar abre la carpeta `lib` de las habitaciones y haz lo mismo en donde tengas instalado tu MAS  
+![014](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/014.png)  
+
+Al hacer esto te encontrarás con 4 carpetas, para esta explicación se usará como ejemplo la carpeta `linux-x86_64`, ábrela y al hacerlo te encontrarás con una carpeta de nombre `lib`  
+![015](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/015.png)  
+
+Repite este proceso en tu MAS y luego abre la carpeta `lib` al hacerlo te encontrarás con otra carpeta de nombre `python 2.7` ábrela también y repite este proceso en el MAS  
+![016](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/016.png)  
+
+Por último copia o corta los archivos que encuentres y pégalos dentro de la carpeta de tu MAS, repite el mismo proceso para las demás carpetas.  
+![017](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/017.png)  
+
 Si hiciste todo correctamente y si es tu primera vez añadiendo habitaciones Monika será capaz de reconocerlas y te explicará como cambiar de habitación.
