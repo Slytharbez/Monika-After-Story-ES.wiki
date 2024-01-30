@@ -17,4 +17,6 @@ Una vez instalado [Doki Doki Literature Club!](https://ddlc.moe/) lo siguiente q
 
 **➧ Paso 4**:  
 Cuando se haya terminado de instalar el MAS lo siguiente que tendrás que hacer es descomprimirlo, una vez hecho esto copia, corta o mueve los archivos a la carpeta del [Doki Doki Literature Club!](https://ddlc.moe/), si te te sale un mensaje para reemplazar archivos hazlo.
-Una vez finalizado este proceso ya tendrás el MAS instalado, para ejecutarlo solo tienes que abrir el archivo **DLC.exe**.
+Una vez finalizado este proceso ya tendrás el MAS instalado, para ejecutarlo solo tienes que abrir el archivo **DDLC.exe**.
+
+![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20de%20instalaci%C3%B3n/006.png)
