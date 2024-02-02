@@ -23,17 +23,17 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 
 ### ➧ Consumibles
 
-| Nombre |  ID | Disponibilidad | Positivo | Condiciones | Condiciones |
+| Nombre |  ID | Disponibilidad | Positivo | Condiciones | Imagen|
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| Bastón de caramelo | *bastoncaramelo.gift* | Solo en Navidad | Sí | Ninguna | ![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Baston%20de%20caramelo.png) |  
-| Café | *cafe.gift* | Todo el año | Sí | Ninguna | ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Galletas%20navide%C3%B1as.png) |  
-| Caramelo | *caramelo.gift* | Todo el año | Sí | Ninguna | ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/cafe.png) |  
-| Chocolate caliente | *chocolatecaliente.gift* | Todo el año | Sí | Ninguna | ------ |
-| Chocolates | *chocolate.gift* | Todo el año | Sí | Ninguna | ------ |
-| Cupcake | *cupcake.gift* | Todo el año | Neutral | Ninguna | ------ |
-| Dulce | *dulce.gift* | Solo en Halloween | Sí | Ninguna | ------ |
-| Galletas navideñas | *galletanavideña.gift* | Solo en Navidad | Sí | Ninguna | ------ |
-| Maíz dulce | *maizdulce.gift* | Solo en Halloween | No | Ninguna | ------ |
+| Bastón de caramelo | bastoncaramelo.gift | Solo en Navidad | Sí | Ninguna | ------ |
+| Café | cafe.gift | Todo el año | Sí | Ninguna | ------ |
+| Caramelo | caramelo.gift | Todo el año | Sí | Ninguna | ------ |
+| Chocolate caliente | chocolatecaliente.gift | Todo el año | Sí | Ninguna | ------ |
+| Chocolates | chocolate.gift | Todo el año | Sí | Ninguna | ------ |
+| Cupcake | cupcake.gift | Todo el año | Neutral | Ninguna | ------ |
+| Dulce | dulce.gift | Solo en Halloween | Sí | Ninguna | ------ |
+| Galletas navideñas | galletanavideña.gift | Solo en Navidad | Sí | Ninguna | ------ |
+| Maíz dulce | maizdulce.gift | Solo en Halloween | No | Ninguna | ------ |
 
 ![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/chocolate%20caliente.png)
 ![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/dulces%20de%20halloween.png)
