@@ -25,29 +25,25 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 
 | Nombre |  ID | Disponibilidad | Positivo | Condiciones | Imagen|
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| Bastón de caramelo | bastoncaramelo.gift | Solo en Navidad | Sí | Ninguna | ------ |
-| Café | cafe.gift | Todo el año | Sí | Ninguna | ------ |
+| Bastón de caramelo | bastoncaramelo.gift | Solo en Navidad | Sí | Ninguna | ![baston](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Baston%20de%20caramelo.png) |
+| Café | cafe.gift | Todo el año | Sí | Ninguna | ![cafe](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/cafe.png) |
 | Caramelo | caramelo.gift | Todo el año | Sí | Ninguna | ------ |
-| Chocolate caliente | chocolatecaliente.gift | Todo el año | Sí | Ninguna | ------ |
+| Chocolate caliente | chocolatecaliente.gift | Todo el año | Sí | Ninguna | ![caliente](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/chocolate%20caliente.png) |
 | Chocolates | chocolate.gift | Todo el año | Sí | Ninguna | ------ |
 | Cupcake | cupcake.gift | Todo el año | Neutral | Ninguna | ------ |
-| Dulce | dulce.gift | Solo en Halloween | Sí | Ninguna | ------ |
-| Galletas navideñas | galletanavideña.gift | Solo en Navidad | Sí | Ninguna | ------ |
-| Maíz dulce | maizdulce.gift | Solo en Halloween | No | Ninguna | ------ |
+| Dulce | dulce.gift | Solo en Halloween | Sí | Ninguna | ![dulce](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/dulces%20de%20halloween.png) |
+| Galletas navideñas | galletanavideña.gift | Solo en Navidad | Sí | Ninguna | ![galletas](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Galletas%20navide%C3%B1as.png) |
+| Maíz dulce | maizdulce.gift | Solo en Halloween | No | Ninguna | ------ |  
 
-![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/chocolate%20caliente.png)
-![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/dulces%20de%20halloween.png)
 ### ➧ Objetos
 
-| Nombre |  ID | Disponibilidad | Positivo | Condiciones | 
-| ------ | ------ | ------ | ------ | ------ |
-| Anillo de promesa | *anillopromesa.gift* | Todo el año | Sí | Tener al menos 400 de afecto |
-| Peluche Quetzal | *peluchequetzal.gift* | Todo el año | Sí | Ninguna |
-| Rosas| *rosas.gift* | Todo el año | Sí | Ninguna |
-| Termo | *termosolomonika.gift* | Todo el año | Sí | Ninguna |
+| Nombre |  ID | Disponibilidad | Positivo | Condiciones | Imagen|
+| ------ | ------ | ------ | ------ | ------ | ------ |
+| Anillo de promesa | *anillopromesa.gift* | Todo el año | Sí | Tener al menos 400 de afecto | ------ |
+| Peluche Quetzal | *peluchequetzal.gift* | Todo el año | Sí | Ninguna | ![quetzal](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/peluche%20quetzal.png) |
+| Rosas| *rosas.gift* | Todo el año | Sí | Ninguna | ![rosas](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Rosa.png) |
+| Termo | *termosolomonika.gift* | Todo el año | Sí | Ninguna | ------ |
 
-![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/rosas.png)
-![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/peluche%20quetzal.png)
 
 ### ➧ Cintas
 
