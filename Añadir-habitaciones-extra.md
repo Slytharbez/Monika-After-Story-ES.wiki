@@ -6,7 +6,7 @@ Antes de empezar con la explicación quiero aclarar que antes de agregar cualqui
 El primer paso será descargar el [pack de selección de habitaciones](https://drive.google.com/drive/folders/1TiihdE9cs6Uxdy0kR4WnC7r-8-K_S0Tv?usp=drive_link) luego de eso descomprime el archivo, este te dejará una carpeta.  
 ![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/000.png)  
 
-Ábrela y al hacer eso te encontrarás con 2 carpetas, una con el nombre `game` y otra con el nombre `lib`.      
+Ábrela y al hacer eso te encontrarás con 2 carpetas, una con el nombre `game` y otra con el nombre `lib`.  
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/001.png)  
 
 Primero abre la carpeta `game` al hacerlo encontrarás 3 carpetas más: `submods`, `python-packages` y `mod_assets`.  
