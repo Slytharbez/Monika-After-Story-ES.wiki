@@ -24,8 +24,8 @@ El piano forma parte de los juegos que vienen por defecto al momento de instalar
 | C6 | ] |
  
 ## ➤ Canciones extras:
-Si eres de las personas que suele usar frecuentemente el piano, o lo usabas y lo dejaste debido al poco contenido que este traía, a continuación descubrirás como puedes añadir más canciones para el piano.
-Puedes descargar las canciones para el piano desde "aquí".
+Si eres de las personas que suele usar frecuentemente el piano, o lo usabas y lo dejaste debido al poco contenido que este traía, a continuación descubrirás como puedes añadir canciones extras para el piano.
+Puedes descargar las canciones desde [aquí](https://drive.google.com/drive/folders/1-D6BxIFK49ARtvfmKt-6_F6fTXoKKcmP).
 
 **➧ Instrucciones**:  
 Una vez descargado la o las canciones que desees agregar, descomprime el archivo, al hacerlo este te dejará una carpeta con el nombre `piano_songs` copia o corta el o los archivos que encuentres dentro de esa carpeta, menos los bloc de notas ya que estos son las instrucciones para que puedas tocar la canción, luego abre la carpeta donde tienes instalado el MAS, abre la carpeta `piano_songs` y pega el o los archivos dentro de esa carpeta.
