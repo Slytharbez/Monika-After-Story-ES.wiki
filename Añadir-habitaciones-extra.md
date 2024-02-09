@@ -3,19 +3,19 @@ La habitación espacial que viene por defecto en el MAS se puede volver algo mon
 Antes de empezar con la explicación quiero aclarar que antes de agregar cualquier tipo de habitación adicional necesitas agregar otras que son necesarias para que las habitaciones que agregues después funcionen correctamente, es por eso que se mostrará como instalar correctamente dichas habitaciones dado que el proceso para instalar cualquier otra habitación es el mismo e incluso mas fácil. 
 
 **➧ Paso 1**:  
-El primer paso será descargar "estas habitaciones" luego de eso descomprime el archivo, este te dejará una carpeta  
+El primer paso será descargar el [pack de selección de habitaciones](https://drive.google.com/drive/folders/1TiihdE9cs6Uxdy0kR4WnC7r-8-K_S0Tv?usp=drive_link) luego de eso descomprime el archivo, este te dejará una carpeta.  
 ![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/000.png)  
 
-Ábrela y al hacer eso te encontrarás con 2 carpetas, una con el nombre `game` y otra con el nombre `lib`      
+Ábrela y al hacer eso te encontrarás con 2 carpetas, una con el nombre `game` y otra con el nombre `lib`.      
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/001.png)  
 
-Primero abre la carpeta `game` al hacerlo encontrarás 3 carpetas más: `submods`, `python-packages` y `mod_assets`  
+Primero abre la carpeta `game` al hacerlo encontrarás 3 carpetas más: `submods`, `python-packages` y `mod_assets`.  
 ![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/002.png)  
 
-Abre la carpeta donde tengas el MAS instalado y luego abre la carpeta `game`, por último abre la carpeta `submods` de las habitaciones y luego abre la carpeta `submods` del MAS, en caso de que no tengas una carpeta `submods` puedes crearla, al hacerlo te encontrarás con una carpeta con el nombre `locator selector`  
+Abre la carpeta donde tengas el MAS instalado y luego abre la carpeta `game`, por último abre la carpeta `submods` de las habitaciones y luego abre la carpeta `submods` del MAS, en caso de que no tengas una carpeta `submods` puedes crearla, al hacerlo te encontrarás con una carpeta con el nombre `locator selector`.  
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/005.png)  
 
-Copia o corta la carpeta `locator selector` dentro de la carpeta `submods` de tu MAS  
+Copia o corta la carpeta `locator selector` dentro de la carpeta `submods` de tu MAS.  
 ![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/006.png)
 
 **➧ Paso 2**:  
