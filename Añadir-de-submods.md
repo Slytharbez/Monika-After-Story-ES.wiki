@@ -14,4 +14,4 @@ En esa misma carpeta crea otra con el nombre `submods`.
 
 **➧ Paso 3**:  
 Por último pega la carpeta, archivos o las carpeta o los archivos del o de los submods que has descargado. Si hiciste todo correctamente al abrir el MAS el contenido del o de los submods se mostrará sin ningún tipo de error.  
-![004](
+![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20de%20submods/004.png)
