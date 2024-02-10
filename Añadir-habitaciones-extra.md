@@ -3,7 +3,7 @@ La habitación espacial que viene por defecto en el MAS se puede volver algo mon
 Antes de empezar con la explicación quiero aclarar que antes de agregar cualquier tipo de habitación adicional necesitas agregar otras que son necesarias para que las habitaciones que agregues después funcionen correctamente, es por eso que se mostrará como instalar correctamente dichas habitaciones dado que el proceso para instalar cualquier otra habitación es el mismo e incluso mas fácil. 
 
 **➧ Paso 1**:  
-El primer paso será descargar el [pack de selección de habitaciones](https://drive.google.com/drive/folders/1TiihdE9cs6Uxdy0kR4WnC7r-8-K_S0Tv?usp=drive_link) luego de eso descomprime el archivo, este te dejará una carpeta.  
+El primer paso será descargar el [pack de selección de habitaciones](https://drive.google.com/drive/folders/1sZS2hvfR5Jr2AoDFqMc0efeubVsEz63K?usp=drive_link) luego de eso descomprime el archivo, este te dejará una carpeta.  
 ![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/000.png)  
 
 Ábrela y al hacer eso te encontrarás con 2 carpetas, una con el nombre `game` y otra con el nombre `lib`.  
