@@ -29,7 +29,7 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 | Café | cafe.gift | Todo el año | Sí | Ninguna | ![cafe](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/cafe.png) |
 | Caramelo | caramelo.gift | Todo el año | Sí | Ninguna | ------ |
 | Chocolate caliente | chocolatecaliente.gift | Todo el año | Sí | Ninguna | ![caliente](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/chocolate%20caliente.png) |
-| Chocolates | chocolate.gift | Todo el año | Sí | Ninguna | ------ |
+| Chocolates | chocolate.gift | Todo el año | Sí | Ninguna | ![chocolates](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Chocolates.png) |
 | Cupcake | cupcake.gift | Todo el año | Neutral | Ninguna | ------ |
 | Dulce | dulce.gift | Solo en Halloween | Sí | Ninguna | ![dulce](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/dulces%20de%20halloween.png) |
 | Galletas navideñas | galletanavideña.gift | Solo en Navidad | Sí | Ninguna | ![galletas](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Galletas%20navide%C3%B1as.png) |
@@ -39,10 +39,10 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 
 | Nombre |  ID | Disponibilidad | Positivo | Condiciones | Imagen|
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| Anillo de promesa | *anillopromesa.gift* | Todo el año | Sí | Tener al menos 400 de afecto | ------ |
+| Anillo de promesa | *anillopromesa.gift* | Todo el año | Sí | Tener al menos 400 de afecto | ![anillo](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Anillo%20de%20promesa.png) |
 | Peluche Quetzal | *peluchequetzal.gift* | Todo el año | Sí | Ninguna | ![quetzal](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/peluche%20quetzal.png) |
 | Rosas| *rosas.gift* | Todo el año | Sí | Ninguna | ![rosas](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Rosa.png) |
-| Termo | *termosolomonika.gift* | Todo el año | Sí | Ninguna | ------ |
+| Termo | *termosolomonika.gift* | Todo el año | Sí | Ninguna | ![termo](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/Regalos%20de%20Monika/Termo%20Solo%20Monika.png) |
 
 
 ### ➧ Cintas
