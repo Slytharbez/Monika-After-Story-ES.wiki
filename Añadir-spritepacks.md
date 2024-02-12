@@ -4,12 +4,12 @@ Puedes revisar [esta recopilación de spritepacks](https://drive.google.com/driv
 **➧ Paso 1**:  
 Para esta explicación se usará como ejemplo ropa adicional, lo primero que tendrás que hacer es descargar la ropa que desees, cualquiera de las opciones mencionadas anteriormente es válida, una vez descargado tendrás que descomprimir todo dentro de una carpeta, se ha de destacar énfasis en esta parte ya que algunos spritepacks no vienen con una carpeta donde están todos los archivos, es por eso que a veces es necesario que dicho proceso se haga de forma manual.
 
-![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/001.png)
-![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/002.png)
+![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/001.png)  
 
 **➧ Paso 2**:   
 Una vez descomprimido, abre la carpeta donde tengas instalado el MAS y abre la carpeta con los archivos del spritepack, para el caso de la ropa te encontrarás con 2 carpetas, una con el nombre `characters` y otra con el nombre `game`, abre la carpeta `characters` y copia o corta el o los archivos que estén dentro, luego pega ese o esos archivos dentro de la carpeta `characters` del MAS.
 
+![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/002.png)
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/003.png)
 ![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/004.png)
 ![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/005.png)
