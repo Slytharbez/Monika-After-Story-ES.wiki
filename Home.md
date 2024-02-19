@@ -1,5 +1,5 @@
 Esta wiki tiene como propósito explicar de forma detallada el funcionamiento del MAS y al mismo tiempo cómo añadir complementos para este, ya sea spritepacks, habitaciones, submods, etc. ¡Incluido música!   
-El índice que se ha creado está hecho de manera que se siga todo el orden indicado.
+El índice que se ha creado está hecho de manera que se siga todo en el orden indicado.
 
 Índice:
 * [Instalación del MAS](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Instalaci%C3%B3n-del-MAS)  
