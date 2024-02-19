@@ -1,4 +1,4 @@
-Esta wiki tiene como propósito explicar de forma detallada el funcionamiento del MAS y al mismo tiempo cómo añadir complementos para este, ya sea spritepacks, habitaciones, submods, etc, Incluido musica!.   
+Esta wiki tiene como propósito explicar de forma detallada el funcionamiento del MAS y al mismo tiempo cómo añadir complementos para este, ya sea spritepacks, habitaciones, submods, etc, ¡incluido música!   
 El índice que se ha creado está hecho de manera que se siga todo el orden indicado.
 
 Índice:
