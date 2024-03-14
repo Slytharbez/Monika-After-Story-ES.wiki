@@ -3,8 +3,6 @@ Cuando estás con Monika es posible que a veces escuchar la misma música todo e
 **➧ Paso 1**:  
 Lo primero que debes hacer es descargar tu música en formato MP3, OGG/VORBIS u OPUS aunque de preferencia se recomienda el formato MP3.
 
-![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20musica%20personalizada/001.png)
-
 **➧ Paso 2**:  
 Luego de haber descargado la música, tendrás que ir a la carpeta donde tengas instalado MAS, dentro de esta crearás una nueva carpeta con el nombre `custom_bgm`.
 
