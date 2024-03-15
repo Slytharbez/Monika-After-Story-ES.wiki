@@ -1,4 +1,4 @@
-Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás luego de haber pasado "cierto tiempo" con ella, en caso de que no tengas el NOU, puedes revisar la carpeta `characters`, si encuentras una nota ábrela y léela para saber como añadir el NOU al MAS.
+Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás luego de haber pasado cierto tiempo con ella, en caso de que no tengas el NOU, puedes revisar la carpeta `characters`, si encuentras un bloc de notas ábrelo y léelo para saber como añadir el NOU a MAS.
 
 ## ➤ Objetivo:
 
