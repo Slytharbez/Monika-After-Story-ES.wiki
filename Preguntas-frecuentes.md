@@ -14,7 +14,7 @@ Por último para pasar tu progreso a otra pc con Windows deberás regresar la ca
 Las actualizaciones de la traducción dependerán en gran medida por el apoyo de la comunidad, de la misma manera de la disponibilidad de los traductores, sin embargo, habrá traducciones continuas mientras existan errores en la traducción, u cambios menores para ir mejorando la traducción día a día. 
 
 ## ➤ ¿Qué hacer si encuentro un error en la traducción?
-Puedes avisarnos en el apartado de discusiones de este repositorio, otra opción es comunicarse con nosotros por nuestro "[servidor de discord]()", es recomendable enviarnos una captura de pantalla del error, o en qué momento u circunstancias ocurre o ocurren para poder arreglarlos, sin embargo, si hay errores ortográficos también puedes avisarnos, ya que a veces podemos pasar de largo aquello por buscar otros tipos de errores, sin embargo, se solucionará a la brevedad para tener la mejor traducción posible.  
+Puedes avisarnos en el apartado de discusiones de este repositorio, otra opción es comunicarse con nosotros por nuestro [servidor de discord](https://discord.gg/K9F4m8ScK3), es recomendable enviarnos una captura de pantalla del error, o en qué momento y circunstancias ocurre u ocurren para poder arreglarlos, sin embargo, si hay errores ortográficos también puedes avisarnos, ya que a veces podemos pasar de largo aquello por buscar otros tipos de errores, sin embargo, se solucionará a la brevedad para tener la mejor traducción posible.  
 
 
 ## ➤ ¿Cómo se puede revertir la traducción al idioma original del mod?
