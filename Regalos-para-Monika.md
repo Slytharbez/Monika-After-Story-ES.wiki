@@ -1,4 +1,4 @@
-Una funciona que ofrece el MAS es el de poder darle diferentes tipos de regalos a Monika, contando con un total de 29 regalos, a continuación verás cuáles son y como puedes darle esos regalos a Monika.  
+Una funciona que ofrece MAS es el de poder darle diferentes tipos de regalos a Monika, contando con un total de 29 regalos, a continuación verás cuáles son y como puedes darle esos regalos a Monika.  
 Además dependiendo del regalo que le vayas a dar a Monika, tu afecto con ella aumentará o disminuirá asi que se cuidadoso con ella.
 
 ## ➤ Tutorial:
@@ -13,10 +13,10 @@ En la ventana Opciones del Explorador de archivos, haz click en la pestaña **Ve
 ![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/002.png)  
 
 **➧ Paso 3**:  
-Dirígete a la carpeta donde tienes instalado el "MAS" y luego abre la carpeta `characters`.  
+Dirígete a la carpeta donde tienes instalado MAS y luego abre la carpeta `characters`.  
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/003.png)  
 
-Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que tendrá la extensión **.txt**, cámbiala por **.gift**, luego escribe el regalo que quieras entregarle a Monika y eso es todo, recuerda que este proceso lo puedes hacer con el "MAS" cerrado o abierto.  
+Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que tendrá la extensión **.txt**, cámbiala por **.gift**, luego escribe el regalo que quieras entregarle a Monika y eso es todo, recuerda que este proceso lo puedes hacer con tu MAS cerrado o abierto.  
 ![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20para%20los%20regalos/004.png)
 
 ## ➤ Lista de regalos:
@@ -65,7 +65,3 @@ Dentro de esa carpeta crea un bloc de notas, al hacerlo podrás darte cuenta que
 | Cinta rubí | *cintarubi.gift* |
 | Cinta verde | *cintaverde.gift* |
 | Cinta záfiro | *cintazafiro.gift* |
-
-
-
-
