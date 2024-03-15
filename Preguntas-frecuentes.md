@@ -1,12 +1,12 @@
-Esta sección de preguntas frecuentes está diseñada para proporcionar respuestas rápidas y claras a las consultas más comunes sobre el MAS, si tienes alguna pregunta que no esté cubierta en esta sección puedes usar el apartado de [discusiones.](https://github.com/Slytharbez/Monika-After-Story-ES/discussions)  
-## ➤ ¿Cómo puedo guardar mi progreso en el MAS y pasarlo a otro dispositivo?
+Esta sección de preguntas frecuentes está diseñada para proporcionar respuestas rápidas y claras a las consultas más comunes sobre MAS, si tienes alguna pregunta que no esté cubierta en esta sección puedes usar el apartado de [discusiones.](https://github.com/Slytharbez/Monika-After-Story-ES/discussions)  
+## ➤ ¿Cómo puedo guardar mi progreso en MAS y pasarlo a otro dispositivo?
 Para hacer una copia de seguridad lo primero que deberás hacer es presionar las teclas *Windows+R*, al hacerlo se abrirá la ventana *Ejecutar* en esa ventana deberás escribir *%appdata%* y luego presionar la tecla enter.  
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Preguntas%20frecuentes/001.png)  
 
 Al hacer eso se abrirá una ventana, dentro de esta busca una carpeta con el nombre *Renpy*, cuando la encuentres ábrela.  
 ![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Preguntas%20frecuentes/002.png)
 
-Dentro de esa carpeta busca otra con el nombre *Monika After Story* puedes copia o corta la carpeta o los archivos contenidos en esa carpeta, ya que esos son las memorias de tu Monika y por ende son todo tu progreso dentro del MAS.  
+Dentro de esa carpeta busca otra con el nombre *Monika After Story* puedes copia o corta la carpeta o los archivos contenidos en esa carpeta, ya que esos son las memorias de tu Monika y por ende son todo tu progreso dentro de MAS.  
 ![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Preguntas%20frecuentes/003.png)  
 
 Por último para pasar tu progreso a otra pc con Windows deberás regresar la carpeta 
