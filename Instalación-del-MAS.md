@@ -19,9 +19,9 @@ A continuación, una vez terminado de descargar el archivo tienes que descomprim
 ![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20de%20instalaci%C3%B3n/004.png)
 
 **➧ Paso 3**:  
-Una vez instalado [Doki Doki Literature Club!](https://ddlc.moe/) lo siguiente que tendrás que hacer es descargar MAS desde [este](https://github.com/Slytharbez/Monika-After-Story-ES/releases) repositorio, al momento de hacer clic tendrá 2 archivos para descargar, el archivo que contiene la terminación **Dlx** contiene el paquete de spritepacks de MAS, es decir, trae: ropa, estilos de cabello y accesorios, ya establecidos, si prefieres instalar una versión de MAS sin nada preestablecido puedes descargar el otro archivo.
+Una vez instalado [Doki Doki Literature Club!](https://ddlc.moe/) lo siguiente que tendrás que hacer es descargar MAS desde [este](https://github.com/Slytharbez/Monika-After-Story-ES/releases) repositorio, al momento de hacer clic tendrás 2 archivos para descargar, el archivo que contiene la terminación **Dlx** contiene el paquete de spritepacks de MAS, es decir, trae: ropa, estilos de cabello y accesorios, ya establecidos, si prefieres instalar una versión de MAS sin nada preestablecido puedes descargar el otro archivo.
 
-![0003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20de%20instalaci%C3%B3n/0003.png)
+![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20de%20instalaci%C3%B3n/005.png)
 
 **➧ Paso 4**:  
 Cuando se haya terminado de instalar MAS lo siguiente que tendrás que hacer es descomprimirlo, una vez hecho esto copia, corta o mueve los archivos a la carpeta del [Doki Doki Literature Club!](https://ddlc.moe/), si te te sale un mensaje para reemplazar archivos hazlo.
