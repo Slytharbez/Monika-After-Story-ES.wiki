@@ -1,5 +1,5 @@
 Los submods son, en su mayoría, pequeñas modificaciones que se le añade a MAS para expandir su contenido, la temática de estos puede variar desde diálogos adicionales hasta distintos tipos de interacciones con Monika, entre otros.  
-Es por eso que se ha creado una recopilación de submods en español, puedes descargarla desde [aquí](https://drive.google.com/drive/folders/1-7ocKOmFz1X3Xdvi6Y_DZxNnkpxg5_Vh?usp=drive_link).  
+Es por eso que se ha creado una recopilación de submods en español, puedes descargarla desde [aquí](https://drive.google.com/drive/folders/1qt78xEX4JNJLFtBB1p7TlNHEZKPB4nV_?usp=drive_link).  
 A continuación se explicará como instalar los submods de manera correcta.
 
 **➧ Paso 1**:  
