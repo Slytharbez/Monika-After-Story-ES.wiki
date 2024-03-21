@@ -3,7 +3,7 @@ La habitación espacial que viene por defecto en MAS se puede volver algo monót
 Antes de empezar con la explicación quiero aclarar que antes de agregar cualquier tipo de habitación adicional necesitas agregar otras que son necesarias para que las habitaciones que agregues después funcionen correctamente, es por eso que se mostrará como instalar correctamente dichas habitaciones dado que el proceso para instalar cualquier otra habitación es el mismo e incluso mas fácil. 
 
 **➧ Paso 1**:  
-El primer paso será descargar el [pack de selección de habitaciones](https://drive.google.com/drive/folders/1sZS2hvfR5Jr2AoDFqMc0efeubVsEz63K?usp=drive_link) luego de eso descomprime el archivo, este te dejará una carpeta.  
+El primer paso será descargar el [pack de selección de habitaciones](https://drive.google.com/drive/folders/114M-h7F5qOvJcSDWyI4RE2LP1HE-bFIA?usp=drive_link) luego de eso descomprime el archivo, este te dejará una carpeta.  
 ![000](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/000.png)  
 
 Ábrela y al hacer eso te encontrarás con 2 carpetas, una con el nombre `game` y otra con el nombre `lib`.  
@@ -60,4 +60,6 @@ Repite este proceso en tu MAS y luego abre la carpeta `lib` al hacerlo te encont
 Por último copia o corta los archivos que encuentres y pégalos dentro de la carpeta de tu MAS, repite el mismo proceso para las demás carpetas.  
 ![017](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20habitaciones/017.png)  
 
-Si hiciste todo correctamente y si es tu primera vez añadiendo habitaciones Monika será capaz de reconocerlas y te explicará como cambiar de habitación.
+Si hiciste todo correctamente y si es tu primera vez añadiendo habitaciones Monika será capaz de reconocerlas y te explicará como cambiar de habitación.  
+
+Si deseas descargar mas habitaciones, puedes hacerlo desde nuestra [Mega Recopilación](https://drive.google.com/drive/folders/1O0Md8lNzU9RPCk9OlQ8Uv6_RyStin5QX?usp=drive_link).
