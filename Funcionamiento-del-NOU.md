@@ -73,9 +73,9 @@ Las reglas de casa son aquellas que usan tú y Monika con el fin de darle sentid
 
 * Puntos para ganar una ronda, por defecto son 200.  
 * Cantidad de cartas en la mano inicial, por defecto son 7.  
-* Puedes jugar con la opción *Stackable Draw 2's* en donde las cartas *Roba 2* y *Roba 4* se acumulan, es decir que el último jugador robará el número de cartas acumulado, por defecto está desactivado.  
-* Puedes activar la opción *Unrestricted Draw 4's* la cual te permite jugar *Roba 4* sin importar el color, por defecto está desactivado.  
-* *Reflect Chaos* hace que reflejar sea mas fácil:
-* Puedes reflejar cualquier *Skip* con un un *Skip* de cualquier color.
+* Puedes jugar con la opción *Roba 2 apilable* en donde las cartas *Roba 2* y *Roba 4* se acumulan, es decir que el último jugador robará el número de cartas acumulado, por defecto está desactivado.  
+* Puedes activar la opción *Roba 4 sin restricciones* la cual te permite jugar *Roba 4* sin importar el color, por defecto está desactivado.  
+* *Reflejo caótico* hace que reflejar sea mas fácil:
+* Puedes reflejar cualquier *Carta de reversa* con una *Carta de reversa* de cualquier color.
 * Puedes reflejar un *Roba 2* con un *Roba 4*.
 * Puedes reflejar un *Roba 4* con otro *Roba 4*, por defecto las últimas 3 opciones mencionadas están desactivadas.
