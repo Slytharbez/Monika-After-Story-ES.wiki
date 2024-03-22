@@ -46,7 +46,7 @@ Esta puede ser una carta de acción diferente, **solo si esta coincide con el co
 ![017](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/rr.png)
 ![018](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/yr.png) 
 * **Carta de bloqueo:**  
-Al jugar esta carta el siguiente jugador a tirar pierde el turno, se puede contrarrestar esta carta al jugar otra carta de bloqueo de cualquier color.
+Al jugar esta carta el siguiente jugador a tirar pierde el turno.
 
 ![019](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/bs.png)
 ![020](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Accion/gs.png)
