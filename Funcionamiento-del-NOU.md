@@ -55,15 +55,15 @@ Al jugar esta carta el siguiente jugador a tirar pierde el turno.
 
 ### ➧ Comodines:
 
-A diferencia de las cartas de las otras cartas anteriormente mencionadas, estas se pueden ocupar en cualquier color siempre y cuando sean las cartas que ha puesto el jugador. Asimismo tienen un efecto especial que las diferencia de las demás cartas.  
+A diferencia de las cartas de las otras cartas anteriormente mencionadas, estas se pueden ocupar en cualquier color siempre y cuando sean las cartas que ha puesto el jugador, excepto la carta *Roba 4*. Asimismo tienen un efecto especial que las diferencia de las demás cartas.  
  
 * **Comodín:**  
 Esta carta coincide con todos los colores, con esta carta puedes cambiar el color de la carta del juego. Por ejemplo, si el jugador tira esta carta y la carta anterior fue una carta amarilla entonces puede decidir si cambiar el rumbo del juego con otro color de carta: rojo, azul, verde.
 
 ![023](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wcc.png)
 
-* **Comodín +4:**  
-Al jugar esta carta tienes que elegir un color a elección, si el jugador no tiene una carta para reflejar (carta de roba +2 de cualquier color) esta tiene que tomar 4 cartas de lo contrario si se tiene la carta para reflejar el jugador que tiro el +4 tendrá que tomar 2 cartas.
+* **Roba 4:**  
+Al jugar esta carta tienes que elegir un color a elección, si el jugador no tiene una carta para reflejar (carta de roba 2 de cualquier color) esta tiene que tomar 4 cartas de lo contrario si se tiene la carta para reflejar el jugador que tiro el 4 tendrá que tomar 2 cartas.
 
 ![024](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Comodines/wd4.png)
 
