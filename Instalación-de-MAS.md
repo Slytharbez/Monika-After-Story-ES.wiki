@@ -1,4 +1,3 @@
-A continuación se explicará como instalar correctamente MAS desde cero.
 ## 📑 Tutorial:
 ### 🏷️ Paso 1:  
 Lo primero que tendrás que hacer es descargar [Doki Doki Literature Club!](https://ddlc.moe/) desde su página oficial, es preferible hacerlo de esta manera y no por Steam ya que si lo instalas desde allí tendrás algunos problemas. Dirígete al botón que dice **Download now**.
