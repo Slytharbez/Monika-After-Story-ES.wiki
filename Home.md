@@ -5,14 +5,14 @@
 El índice que se ha creado está organizado para que puedas revisar todo el contenido en el orden indicado y aprovechar al máximo las posibilidades que MAS ofrece. 🚀
 
 ## 🏷️ Índice:
-* 📌 [Instalación de MAS](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Instalaci%C3%B3n-del-MAS)](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Instalaci%C3%B3n-del-MAS)  
-* 📌 [[Regalos que puedes darle a Monika](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Regalos-para-Monika)](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Regalos-para-Monika)  
-* 📌 [Funcionamiento del NOU](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Funcionamiento-del-NOU)](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Funcionamiento-del-NOU)  
-* 📌 [Añadir música personalizada](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-m%C3%BAsica-personalizada)](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-m%C3%BAsica-personalizada)  
-* 📌 [El piano](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/El-piano)](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/El-piano)  
-* 📌 [Añadir submods](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-de-submods)](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-de-submods)  
-* 📌 [Añadir habitaciones extra](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-habitaciones-extra)](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-habitaciones-extra)  
-* 📌 [Añadir spritepacks](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-spritepacks)](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/A%C3%B1adir-spritepacks)  
-* 📌 [Preguntas frecuentes](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Preguntas-frecuentes)](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/Preguntas-frecuentes)
+* 📌 [Instalación de MAS](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%93%A5-Instalaci%C3%B3n-de-MAS)  
+* 📌 [[Regalos que puedes darle a Monika](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%8E%81-Regalos-para-Monika)  
+* 📌 [Funcionamiento del NOU](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%83%8F-Funcionamiento-del-NOU)  
+* 📌 [Añadir música personalizada](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%8E%A7-A%C3%B1adir-m%C3%BAsica-personalizada)  
+* 📌 [El piano](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%8E%B9-El-piano)  
+* 📌 [Añadir submods](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%92%BB-A%C3%B1adir-submods)  
+* 📌 [Añadir habitaciones extra](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%8F%98%EF%B8%8F-A%C3%B1adir-habitaciones-extra)  
+* 📌 [Añadir spritepacks](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%A5%BB-A%C3%B1adir-spritepacks)  
+* 📌 [Preguntas frecuentes](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%E2%81%89%EF%B8%8F-Preguntas-frecuentes)
 
 Explora cada sección para descubrir tutoriales paso a paso, consejos prácticos y las últimas actualizaciones que te ayudarán a personalizar y mejorar tu experiencia con **Monika After Story**. ¡Disfruta navegando y creando contenido único para tu juego! 🎨
