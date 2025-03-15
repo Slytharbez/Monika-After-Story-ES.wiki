@@ -1,6 +1,6 @@
 La habitación espacial que viene por defecto en MAS se puede volver algo monótona con el tiempo, es por eso que esta maravillosa comunidad ha creado diversos tipos de habitaciones extra, de esta manera podrás pasar tiempo con Monika en más de un solo lugar.  
 
-Antes de empezar con la explicación quiero aclarar que antes de agregar cualquier tipo de habitación adicional necesitas agregar otras que son necesarias para que las habitaciones que agregues después funcionen correctamente, es por eso que se mostrará como instalar correctamente dichas habitaciones dado que el proceso para instalar cualquier otra habitación es el mismo e incluso mas fácil. 
+Antes de empezar con la explicación quiero aclarar que antes de agregar cualquier tipo de habitación adicional se recomienda agregar otras que son necesarias para que las habitaciones que agregues después funcionen correctamente, es por eso que se mostrará como instalar correctamente dichas habitaciones dado que el proceso para instalar cualquier otra habitación es el mismo e incluso mas fácil. 
 
 **➧ Paso 1**:  
 El primer paso será descargar el [pack de selección de habitaciones](https://drive.google.com/drive/folders/114M-h7F5qOvJcSDWyI4RE2LP1HE-bFIA?usp=drive_link) luego de eso descomprime el archivo, este te dejará una carpeta.  
