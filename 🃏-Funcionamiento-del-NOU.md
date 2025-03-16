@@ -1,6 +1,6 @@
 Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás luego de haber pasado cierto tiempo con ella, en caso de que no tengas el NOU, puedes revisar la carpeta `characters`, si encuentras un bloc de notas ábrelo y léelo para saber como añadir NOU a MAS. 🧩
 
-## 📌 Objetivo del juego:
+# 📌 Objetivo del juego:
 
 * El objetivo es jugar todas tus cartas antes de que el oponente lo haga, cada ronda te recompensa con cierta cantidad de puntos, esta depende de las cartas restantes en la mano del oponente. 😼 
 * Es posible ganar una ronda y al mismo tiempo no ganar ningún punto y viceversa, es decir, perder y no conceder ningún punto. 😶‍🌫️  
@@ -10,7 +10,7 @@ Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás 
 * Por defecto tú y Monika pueden reflejar algunas cartas de acción solo solo si tienen las cartas adecuadas. 🔄 
 * Por defecto solo puedes jugar *Roba 4* cuando no tienes cartas del color actual de la pila de descarte. 🀄
 
-## 🎴 Tipos de cartas del NOU:  
+# 🎴 Tipos de cartas del NOU:  
 Los tipos de cartas del NOU se subdividen en 3 tipos: las numéricas, las de acción y los comodines. Asimismo las cartas numéricas y las de acción estarán disponibles en 4 colores, los cuales son: 
 * Rojo 🔴
 * Celeste 🔵
