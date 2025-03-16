@@ -13,6 +13,6 @@ El índice que se ha creado está organizado para que puedas revisar todo el con
 * 📌 [Añadir submods](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%92%BB-A%C3%B1adir-submods)  
 * 📌 [Añadir habitaciones extra](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%8F%98%EF%B8%8F-A%C3%B1adir-habitaciones-extra)  
 * 📌 [Añadir spritepacks](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%A5%BB-A%C3%B1adir-spritepacks)  
-* 📌 [Preguntas frecuentes](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%E2%81%89%EF%B8%8F-Preguntas-frecuentes)
+* 📌 [Preguntas frecuentes](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%E2%9D%93-Preguntas-frecuentes)
 
 Explora cada sección para descubrir tutoriales paso a paso, consejos prácticos y las últimas actualizaciones que te ayudarán a personalizar y mejorar tu experiencia con **Monika After Story**. ¡Disfruta navegando y creando contenido único para tu juego! 🎨
