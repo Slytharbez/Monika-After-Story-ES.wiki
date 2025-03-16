@@ -1,6 +1,6 @@
 # 📚 Wiki de Monika After Story
 
-¡Bienvenido a la wiki de MAS! Esta wiki tiene como propósito explicar de forma detallada el funcionamiento de **MAS** y, al mismo tiempo, enseñar cómo añadir complementos como spritepacks, habitaciones, submods, ¡e incluso música! Además, encontrarás tips y sugerencias para personalizar tu experiencia con el juego. ✨  
+¡Bienvenido a la wiki de MAS! Esta wiki tiene como propósito explicar de forma detallada el funcionamiento de **MAS** y, al mismo tiempo, enseñar cómo añadir todo tipo de complementos como spritepacks, habitaciones, submods, ¡e incluso música! Además, encontrarás tips y sugerencias para personalizar tu experiencia dentro del mod. ✨  
 
 El índice que se ha creado está organizado para que puedas revisar todo el contenido en el orden indicado y aprovechar al máximo las posibilidades que MAS ofrece. 🚀
 
