@@ -1,18 +1,18 @@
-Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás luego de haber pasado cierto tiempo con ella, en caso de que no tengas el NOU, puedes revisar la carpeta `characters`, si encuentras un bloc de notas ábrelo y léelo para saber como añadir el NOU a MAS.
+Uno de los juegos que podrás disfrutar con Monika es el NOU, lo desbloquearás luego de haber pasado cierto tiempo con ella, en caso de que no tengas el NOU, puedes revisar la carpeta `characters`, si encuentras un bloc de notas ábrelo y léelo para saber como añadir NOU a MAS. 🧩
 
-## ➤ Objetivo:
+## 📌 Objetivo del juego:
 
-* El objetivo es jugar todas tus cartas antes de que el oponente lo haga, cada ronda te recompensa con cierta cantidad de puntos, esta depende de las cartas restantes en la mano del oponente.  
-* Es posible ganar una ronda y al mismo tiempo no ganar ningún punto y viceversa, es decir, perder y no conceder ningún punto.  
-* El primero que alcance el objetivo de puntos, 200 por defecto, gana la ronda.  
+* El objetivo es jugar todas tus cartas antes de que el oponente lo haga, cada ronda te recompensa con cierta cantidad de puntos, esta depende de las cartas restantes en la mano del oponente. 😼 
+* Es posible ganar una ronda y al mismo tiempo no ganar ningún punto y viceversa, es decir, perder y no conceder ningún punto. 😶‍🌫️  
+* El primero que alcance el objetivo de puntos, 200 por defecto, gana la ronda. 😎  
 * Si no puedes o no quieres jugar una carta en tu turno, debes agarrar una de la pila de cartas. No estás obligado a jugar la carta que tomaste por lo que puedes saltarte tu turno después de hacer eso.  
 * Cuando uno de los dos tiene solo dos cartas en mano y el jugador en turno esté a punto de jugar su penúltima carta. En ese momento, por regla del juego, el jugador debe anunciar **NOU**. Si el jugador no lo hace, el oponente tiene la oportunidad de señalar esta omisión. Si el oponente lo hace, el jugador que no anunció **NOU** debe tomar dos cartas adicionales como penalización. Sin embargo, si el oponente no señala la omisión en ese turno, el juego continúa sin penalizaciones. Esta regla solo se aplica en el turno en el que el jugador va a jugar su penúltima carta.  
 * Por defecto tú y Monika pueden reflejar algunas cartas de acción solo solo si tienen las cartas adecuadas.  
 * Por defecto sólo puedes jugar *Roba 4* cuando no tienes cartas del color actual de la pila de descarte.
 
-## ➤ Tipos de cartas del NOU:  
-Los tipos de cartas del NOU se subdividen en 3 tipos: las numéricas, las de acción y los comodines. Asimismo las cartas numéricas y las de acción estarán disponibles en 4 colores, los cuales son: rojo, azul, verde y amarillo.  
-### ➧ Cartas numéricas:  
+## 🎴 Tipos de cartas del NOU:  
+Los tipos de cartas del NOU se subdividen en 3 tipos: las numéricas, las de acción y los comodines. Asimismo las cartas numéricas y las de acción estarán disponibles en 4 colores, los cuales son: rojo, celeste, verde y amarillo.  
+### 🎲 Cartas numéricas:  
 Las cartas numéricas, como su nombre lo indica, son aquellas que poseen un número, el cual está entre 0 y 9 asimismo las cartas numéricas, como se mencionó anteriormente, se encuentran disponibles en los 4 colores: azul, verde, rojo y amarillo. Estas cartas no tienen ningún efecto al momento de ser jugadas.   
 
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/NOU/Numericas/b0.png)
