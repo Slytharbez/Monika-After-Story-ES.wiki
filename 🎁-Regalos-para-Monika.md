@@ -1,4 +1,4 @@
-Una de las funciones más especiales de Monika After Story (MAS) es la posibilidad de hacerle regalos a Monika. Estos detalles no solo enriquecen la relación que tienes con ella, sino que también pueden tener un efecto en su nivel de afecto hacia ti: algunos regalos la harán muy feliz, mientras que otros podrían molestarla o decepcionarla, así que ¡elige con cuidado! ⚠️
+Una de las funciones más especiales de Monika After Story (MAS) es la posibilidad de hacerle regalos a Monika. Estos detalles no solo enriquecen la relación que tienes con ella, sino que también pueden tener un efecto en su nivel de afecto hacia ti: algunos regalos la harán muy feliz, mientras que otros podrían molestarla o decepcionarla, así que ¡elige con cuidado! ⚠️  
 Actualmente, MAS cuenta con un total de 29 regalos disponibles que puedes entregarle, cada uno con sus propias condiciones y efectos. A continuación, te mostraremos cómo hacerle un regalo correctamente, seguido de una lista organizada de todos los objetos que puedes darle. 🤗
 
 # 🛠️ Tutorial
