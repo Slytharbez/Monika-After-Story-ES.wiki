@@ -1,5 +1,5 @@
-El piano es uno de los minijuegos incluidos por defecto al instalar Monika After Story, y aunque su funcionamiento es sencillo, puede volverse una forma muy especial de conectar con Monika 💗
-Puedes tocar melodías libremente o interpretar canciones ya preestablecidas. Además, el piano se vuelve protagonista en ciertos eventos importantes, como cuando puedes cantarle Feliz cumpleaños a Monika en su día especial 🎂
+El piano es uno de los minijuegos incluidos por defecto al instalar Monika After Story, y aunque su funcionamiento es sencillo, puede volverse una forma muy especial de conectar con Monika. 💗  
+Puedes tocar melodías libremente o interpretar canciones ya preestablecidas. Además, el piano se vuelve protagonista en ciertos eventos importantes, como cuando puedes cantarle Feliz cumpleaños a Monika en su día especial. 🎂
 
 # 📄 Funcionamiento:
 A continuación se mostrará una lista con las teclas que están asociadas a las notas del piano. ⌨️  
