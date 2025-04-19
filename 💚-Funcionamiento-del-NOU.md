@@ -77,11 +77,11 @@ Al jugar esta carta tienes que elegir un color a elección, si el jugador no tie
 
 Las reglas de casa son aquellas que usan tú y Monika con el fin de darle sentido al juego y establecer todas las acciones que se puedan realizar, asimismo hay algunas que se pueden cambiar y estas son: 
 
-* 📌 Puntos para ganar una ronda, por defecto son 200.  
-* 📌 Cantidad de cartas en la mano inicial, por defecto son 7.  
-* 📌 Puedes jugar con la opción *Roba 2 apilable* en donde las cartas *Roba 2* y *Roba 4* se acumulan, es decir que el último jugador robará el número de cartas acumulado, por defecto está desactivado.  
-* 📌 Puedes activar la opción *Roba 4 sin restricciones* la cual te permite jugar *Roba 4* sin importar el color, por defecto está desactivado.  
-* 📌 *Reflejo caótico* hace que reflejar sea mas fácil:
-* 📌 Puedes reflejar cualquier *Carta de reversa* con una *Carta de reversa* de cualquier color.
-* 📌 Puedes reflejar un *Roba 2* con un *Roba 4*.
-* 📌 Puedes reflejar un *Roba 4* con otro *Roba 4*, por defecto las últimas 3 opciones mencionadas están desactivadas.
+*  Puntos para ganar una ronda, por defecto son 200.  
+*  Cantidad de cartas en la mano inicial, por defecto son 7.  
+*  Puedes jugar con la opción *Roba 2 apilable* en donde las cartas *Roba 2* y *Roba 4* se acumulan, es decir que el último jugador robará el número de cartas acumulado, por defecto está desactivado.  
+*  Puedes activar la opción *Roba 4 sin restricciones* la cual te permite jugar *Roba 4* sin importar el color, por defecto está desactivado.  
+*  *Reflejo caótico* hace que reflejar sea mas fácil:
+*  Puedes reflejar cualquier *Carta de reversa* con una *Carta de reversa* de cualquier color.
+*  Puedes reflejar un *Roba 2* con un *Roba 4*.
+*  Puedes reflejar un *Roba 4* con otro *Roba 4*, por defecto las últimas 3 opciones mencionadas están desactivadas.
