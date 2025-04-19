@@ -1,4 +1,4 @@
-Los spritepacks son cualquier tipo de añadido extra para la apariencia de Monika, ya sea ropa, accesorios, estilos de cabello, etc. 💃 
+Los spritepacks son cualquier tipo de añadido extra para la apariencia de Monika, ya sea ropa, accesorios, estilos de cabello, etc. 💃  
 Puedes revisar [el paquete de spritepacks de MAS](https://drive.google.com/drive/folders/1Wt24uipCt2Xg-aorwNihQ8zhQ2oE8psk?usp=drive_link) o nuestra [Mega Recopilación](https://drive.google.com/drive/folders/12FvXqepTgeY8eRVcS4yHRLydZc4Que9h?usp=drive_link) para conseguir algunos, antes de pasar a la explicación de como se instala un spritepack es necesario aclarar unas cosas, el proceso para la instalación puede variar un poco dependiendo del tipo de spritepack que elijas pero el proceso es el mismo, a continuación se mostrará como instalar correctamente un spritepack. ✨ 
 
 **➧ Paso 1**:  
