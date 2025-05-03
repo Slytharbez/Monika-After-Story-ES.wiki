@@ -6,7 +6,7 @@ El índice que se ha creado está organizado para que puedas revisar todo el con
 
 ## 🏷️ Índice:
 * 📌 [Instalación de MAS](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%93%A5-Instalaci%C3%B3n-de-MAS)  
-* 📌 [El sistema de afecto en MAS]()
+* 📌 [El sistema de afecto en MAS](https://github.com/The-Encoders-Club/Monika-After-Story-ES/wiki/%F0%9F%92%9D-El-sistema-de-afecto-en-MAS)
 * 📌 [Regalos que puedes darle a Monika](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%8E%81-Regalos-para-Monika)  
 * 📌 [El piano](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%8E%B9-El-piano)  
 * 📌 [Funcionamiento del NOU](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%92%9A-Funcionamiento-del-NOU)  
