@@ -4,39 +4,39 @@ Puedes revisar [el paquete de spritepacks de MAS](https://drive.google.com/drive
 ## 🏷️ Paso 1  
 Para esta explicación se usará como ejemplo ropa adicional, lo primero que tendrás que hacer es descargar la ropa que desees, cualquiera de las opciones mencionadas anteriormente es válida, una vez descargado tendrás que descomprimir todo dentro de una carpeta, se ha de destacar énfasis en esta parte ya que algunos spritepacks no vienen con una carpeta donde están todos los archivos, es por eso que a veces es necesario que dicho proceso se haga de forma manual.
 
-![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/001.png)  
+![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/001.png)  
 
 ## 🏷️ Paso 2   
 Una vez descomprimido, abre la carpeta donde tengas instalado MAS y abre la carpeta con los archivos del spritepack, para el caso de la ropa te encontrarás con 2 carpetas, una con el nombre `characters` y otra con el nombre `game`.  
-![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/002.png)  
+![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/002.png)  
 Abre la carpeta `characters` y copia o corta el o los archivos que estén dentro.  
-![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/003.png)  
+![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/003.png)  
 Luego pega ese o esos archivos dentro de la carpeta `characters` de MAS.  
-![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/004.png)
-![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/005.png)  
+![004](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/004.png)
+![005](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/005.png)  
 
 ## 🏷️ Paso 3  
 Lo siguiente que tendrás que hacer es abrir la carpeta `game` tanto de MAS como del spritepack que has descargado.  
-![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/006.png)  
+![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/006.png)  
 Dentro de esa carpeta encontrarás otra con el nombre `mod_assets`.  
-![007](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/007.png)  
+![007](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/007.png)  
 Abre esa carpeta tanto en MAS como la en la del spritepack, a su vez dentro de esa carpeta encontrarás 2 más con el nombre `monika` y `thumbs`.  
-![008](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/008.png)
+![008](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/008.png)
 Abre la carpeta `thumbs` del spritepack y de MAS, luego copia o corta el o los archivos que estén dentro de `thumbs` del spritepack. 
-![009](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/009.png)  
+![009](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/009.png)  
 Por último pega ese o esos archivos dentro de la carpeta `thumbs` de MAS.  
-![010](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/010.png)  
+![010](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/010.png)  
 
 ## 🏷️ Paso 4 
-Para finalizar abre la carpeta `monika` tanto la de MAS como la del spritepack, al abrir esa carpeta encontrarás otras 2, a veces pueden ser más, o menos, pero comunmente son solo 2, con el nombre `j` y `c`.  
-![011](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/011.png)  
+Para finalizar abre la carpeta `monika` tanto la de MAS como la del spritepack, al abrir esa carpeta encontrarás otras 2, a veces pueden ser más, o menos, pero comúnmente son solo 2, con el nombre `j` y `c`.  
+![011](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/011.png)  
 Abre la carpeta `j` tanto en el spritepack como en MAS.  
-![012](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/012.png)  
+![012](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/012.png)  
 Copia o corta el o los archivos que están dentro de la carpeta `j` del spritepack y luego pega ese o esos archivos dentro de la carpeta de MAS.  
-![013](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/013.png)  
+![013](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/013.png)  
 Repite este mismo proceso con la carpeta `c` o con otras carpetas, si es que te aparecen más.  
-![014](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/014.png)  
-![015](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Tutorial%20spritepacks/015.png)  
+![014](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/014.png)  
+![015](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20spritepacks/015.png)  
 Al momento de entrar a MAS Monika reconocerá el spritepack, en este caso ropa, como un regalo, si has hecho todo correctamente podrás usarlos sin problemas. 
 
 ## 📝 Aclaraciones  
