@@ -4,7 +4,7 @@ Actualmente, MAS cuenta con un total de 29 regalos disponibles que puedes entreg
 # 🛠️ Tutorial
 
 ## 🏷️ Paso 1:  
-Presiona teclas **Windows + R**, al hacer eso se te abrirá la ventana **Ejecutar**, lo siguiente que tendrás que hacer es poner este comando **control.exe folders** y luego presionar la tecla enter. Al hacer esto se abrirá una ventana con el nombre de **Opciones del Explorador de archivos**.
+Presiona teclas **Windows + R**, al hacer eso se te abrirá la ventana **Ejecutar**, lo siguiente que tendrás que hacer es poner este comando **control.exe folders** y luego presionar la tecla enter. Al hacer esto se abrirá una ventana con el nombre de **Opciones del Explorador de archivos**.  
 ![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20para%20los%20regalos/001.png)  
 
 ## 🏷️ Paso 2:  
