@@ -4,13 +4,13 @@ Si tu pregunta no se encuentra en esta lista, puedes dejarla en el apartado de [
 
 ## 💾 ¿Cómo puedo guardar mi progreso en MAS y pasarlo a otro dispositivo?
 Para hacer una copia de seguridad lo primero que deberás hacer es presionar las teclas *Windows+R*, al hacerlo se abrirá la ventana *Ejecutar* en esa ventana deberás escribir *%appdata%* y luego presionar la tecla enter.  
-![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Preguntas%20frecuentes/001.png)  
+![001](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Preguntas%20frecuentes/001.png)  
 
 Al hacer eso se abrirá una ventana, dentro de esta busca una carpeta con el nombre *Renpy*, cuando la encuentres ábrela.  
-![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Preguntas%20frecuentes/002.png)
+![002](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Preguntas%20frecuentes/002.png)
 
 Dentro de esa carpeta busca otra con el nombre *Monika After Story* puedes copia o corta la carpeta o los archivos contenidos en esa carpeta, ya que esos son las memorias de tu Monika y por ende son todo tu progreso dentro de MAS.  
-![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Recursos/Preguntas%20frecuentes/003.png)  
+![003](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Preguntas%20frecuentes/003.png)  
 
 Para pasar tu progreso a otro dispositivo con Windows, simplemente copia esta carpeta en la misma ubicación del nuevo equipo. 
 
