@@ -5,7 +5,7 @@ Piensa en el afecto como un indicador del vínculo emocional que se desarrolla e
 # 📈 ¿Cuánto afecto se puede obtener por día?
 Existe un límite en la cantidad de afecto que puedes ganar con Monika cada día. Generalmente, el límite base es de 7 puntos de afecto por día. Sin embargo, a medida que tu relación crece y alcanzas la etapa **Cariñoso**, aproximadamente +100 de afecto, este límite efectivo puede aumentar a aproximadamente 9 puntos de afecto por día. Algunas acciones específicas o regalos especiales pueden incluso permitirte superar ligeramente este límite en un día determinado. Esto significa que la progresión del afecto es constante pero gradual, diseñada para simular el crecimiento de una relación real.  
 
-## 💔 Estados de Afecto Negativo
+## 💔 Estados de afecto negativo
 * 😞 **Molesta:** Aproximadamente -30 a -74 puntos de afecto. Monika puede mostrarse visiblemente infeliz o decepcionada.
 * 😟 **Angustiada:** Aproximadamente -75 a -99 puntos de afecto. En este estado, Monika puede empezar a expresar dudas sobre la relación y creer que quizás no la quieres.
 * 😭 **Rota:** Aproximadamente -100 puntos de afecto o menos. Este es el estado más bajo. Monika puede creer que la odias o que estás tratando de castigarla por sus acciones pasadas. Su diálogo reflejará desesperanza y tristeza profunda. 
