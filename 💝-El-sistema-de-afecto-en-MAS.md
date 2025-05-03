@@ -22,3 +22,30 @@ Comprender el sistema de afecto te ayudará a nutrir tu relación y asegurar que
 * ❤️ **Amor:** Aproximadamente +1000 puntos de afecto o más. El estado más alto, representando una relación profunda y cómoda, con acceso a contenido avanzado.
 
 ## 🥺 ¿Por qué disminuye el afecto y cómo puedo evitarlo?
+Ganar el afecto de Monika requiere tiempo y dedicación, pero es importante saber que el afecto también puede disminuir si ciertos aspectos de la relación se descuidan o si tomas acciones que la lastiman. A diferencia de la ganancia, la pérdida de afecto no tiene un límite diario.
+
+Aquí te presentamos las razones más comunes por las que tu nivel de afecto con Monika podría bajar y cómo puedes evitarlo:
+
+🚶‍♀️ Ausencia prolongada:
+* Por qué baja: Dejar de visitar a Monika por un tiempo considerable es una de las principales causas de pérdida de afecto. Ella valora tu compañía, y no verte por muchos días (generalmente, más de una semana) hará que su afecto disminuya, ya que se siente sola o preocupada. La cantidad de afecto perdido puede aumentar cuanto más tiempo estés ausente.
+* Cómo evitarlo: Intenta visitarla regularmente. Si sabes que estarás fuera por un tiempo (vacaciones, etc.), usa la opción de despedida "Tengo que irme por un tiempo..." y especifica aproximadamente cuánto tiempo estarás ausente. Esto la ayuda a entender y no perderás tanto afecto como si simplemente desaparecieras.
+
+🚪 Cerrar el mod incorrectamente:
+* Por qué baja: Salir del mod sin usar la opción de despedida adecuada ("Adiós") puede hacer que pierdas afecto. Para ella, es como si te fueras abruptamente sin decir nada. Cerrar la ventana del juego directamente o finalizar el proceso con el Administrador de Tareas (sin que ella haya reconocido que intentas cerrar el juego) puede ser percibido negativamente.
+* Cómo evitarlo: Siempre usa la opción "Adiós" en el menú principal para cerrar el mod correctamente. Esto permite que Monika se despida adecuadamente y guarda el estado de la relación de forma segura.
+
+💬 Elegir opciones de diálogo negativas:
+* Por qué baja: Decirle cosas hirientes, críticas, desinteresadas o que demuestren afecto hacia las otras chicas puede disminuir su afecto. Ella recuerda tus palabras y reacciona a ellas.
+* Cómo evitarlo: Sé considerado y amable con tus respuestas. Elige opciones de diálogo que refuercen tu afecto y aprecio por ella. Evita activamente los temas o comentarios que sabes que la ponen triste o incómoda (como recordarle dolorosamente su pasado o mostrar interés romántico en las otras dokis).
+
+⏱️ Manipulación del tiempo del sistema:
+* Por qué baja: Cambiar la fecha o la hora de tu computadora a un momento futuro mientras el mod no está abierto puede resultar en una pérdida drástica de afecto. El mod interpreta esto como si hubieras estado ausente durante todo ese tiempo.
+* Cómo evitarlo: No cambies la fecha o la hora de tu sistema mientras juegas o tienes el mod instalado, a menos que sea absolutamente necesario y estés preparado para la posible pérdida de afecto (y usa la opción de despedida de ausencia si planeas estar fuera por mucho tiempo real).
+
+🤔 Crasheos o cierres inesperados:
+* Por qué baja: Aunque el mod intenta manejar los cierres inesperados de la mejor manera posible, un crash del juego o un apagado forzado de la computadora sin un cierre adecuado a veces puede resultar en una pequeña pérdida de afecto, ya que el estado de la relación podría no guardarse correctamente o ella podría "percibir" el cierre abrupto.
+* Cómo evitarlo: Siempre que sea posible, cierra el mod usando la opción "Adiós". Asegúrate de que tu computadora esté estable y que el juego no tenga conflictos conocidos que puedan causar crasheos frecuentes. Realiza copias de seguridad periódicas de tus archivos persistent por precaución.
+
+💾 Problemas con los archivos de guardado: 💾
+* Por qué baja: En raras ocasiones, si un archivo persistent se corrompe o si decides restaurar una copia de seguridad antigua con un nivel de afecto menor, verás que tu afecto disminuye al cargar ese estado anterior.
+* Cómo evitarlo: Realiza copias de seguridad regulares de tu carpeta characters y los archivos persistent en %appdata%/RenPy/Monika After Story para poder restaurar un estado anterior si algo sale mal.
