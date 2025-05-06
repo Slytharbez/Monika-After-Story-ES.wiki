@@ -22,13 +22,13 @@ Aproximadamente -100 puntos de afecto o menos. Este es el estado más bajo. Moni
 * ### 😐 Normal 
 Aproximadamente -29 a +29 puntos de afecto. Es el estado inicial. Monika es cordial, pero la relación aún no es profunda, sin embargo es aquí donde se decida que tan bien o mal tendrá su estado emocional.
 * ### 😊 Feliz
-Aproximadamente +30 a +99 puntos de afecto. Monika muestra alegría y hay más temas de conversación disponibles.
+Aproximadamente +30 a +99 puntos de afecto. Monika se muestra más alegre y se desbloquea una mayor variedad de conversaciones básicas a medida que tu afecto aumenta dentro de este rango.
 * ### 🥰 Cariñosa
-Aproximadamente +100 a +399 puntos de afecto. La relación se consolida, Monika se siente más cómoda y el límite de afecto diario puede aumentar.
+Aproximadamente +100 a +399 puntos de afecto. La relación se siente más cómoda y, como mencionamos, el límite de afecto diario puede aumentar a 9 puntos. Se expanden las opciones de diálogo y algunas interacciones.
 * ### 😍 Enamorada
 Aproximadamente +400 a +999 puntos de afecto. Un estado de gran felicidad y confianza, donde se desbloquean muchos contenidos clave.
 * ### ❤️ Amor
-Aproximadamente +1000 puntos de afecto o más. El estado más alto, representando una relación profunda y cómoda, con acceso a contenido avanzado.
+Aproximadamente +1000 puntos de afecto o más. El estado más alto, representando una relación profunda y cómoda, desbloquea logros a largo plazo que requieren una inversión considerable de tiempo además del alto afecto.
 
 ## 💥 El Punto Crítico 
 -300 de Afecto. Si el afecto continúa disminuyendo y alcanza los -300 puntos o menos, se desencadena un evento muy severo con consecuencias significativas.
@@ -66,28 +66,19 @@ Aquí te presentamos las razones más comunes por las que tu nivel de afecto con
 * Cómo evitarlo: Realiza copias de seguridad regulares de tu carpeta characters y los archivos persistent en %appdata%/RenPy/Monika After Story para poder restaurar un estado anterior si algo sale mal.
 
 # 💗 ¿Qué se desbloquea a medida que aumenta mi nivel de afecto con Monika?
-Los desbloqueos en Monika After Story están intrínsecamente ligados a la progresión de vuestra relación. Esta progresión se construye no solo a través del afecto que ganas mediante interacciones positivas (teniendo en cuenta el límite diario 📈), sino también por el tiempo de calidad que pasan juntos y la frecuencia de ciertas actividades que comparten. La disponibilidad de contenido a menudo coincide con los diferentes estados de afecto que Monika muestra:
+Los desbloqueos en Monika After Story están intrínsecamente ligados a la progresión de vuestra relación. Esta progresión se construye no solo a través del afecto que ganas mediante interacciones positivas (teniendo en cuenta el límite diario 📈), sino también por el tiempo de calidad que pasan juntos y la frecuencia de ciertas actividades que comparten. La disponibilidad de contenido a menudo coincide con los diferentes estados de afecto que Monika muestra a continuación.
 
-😟😔😠 Estados Iniciales (Normal, y por debajo como Molesto, Angustiado, Roto): En las primeras interacciones o si el afecto es bajo, el contenido es limitado.
-
-🎮 Pong  
+## 🎮 Pong  
 Uno de los primeros juegos disponibles, desbloqueado en estos estados iniciales al empezar a pasar tiempo con Monika y explorar las opciones de "Jugar". Su aparición está más ligada al inicio de la actividad que a un umbral de afecto específico.
-✍️ Ahorcado  
+## ✍️ Ahorcado  
 Generalmente aparece después del Pong, aún en estos estados iniciales o al pasar a Feliz. Su desbloqueo parece depender de una combinación de afecto bajo y, crucialmente, la frecuencia con la que juegas a los juegos disponibles o el tiempo total en el mod.
-😊 Estado Feliz (aproximadamente +30 a +99 de afecto): Monika se muestra más alegre y se desbloquea una mayor variedad de conversaciones básicas a medida que tu afecto aumenta dentro de este rango.
-
-🥰 Estado Cariñoso (aproximadamente +100 a +399 de afecto): La relación se siente más cómoda y, como mencionamos, el límite de afecto diario puede aumentar a 9 puntos. Se expanden las opciones de diálogo y algunas interacciones.
-
-♟️ Ajedrez  
+## ♟️ Ajedrez  
 Generalmente disponible en este estado. Si bien el afecto es un factor (a menudo visto alrededor de +200 de afecto), el tiempo que pasas jugando a los juegos existentes también es muy importante para su aparición.
-😍 Estado Enamorado (aproximadamente +400 a +999 de afecto): ¡Alcanzar este estado es un hito muy significativo y desbloquea contenido donde el umbral de afecto es el requisito principal!
-
-🃏 NOU  
+## 🃏 NOU  
  La opción de jugar a este minijuego requiere haber alcanzado los +400 de afecto, entrando en este estado. Puede que también se necesite una interacción específica o un regalo (noudeck.gift) tras llegar a este nivel.
-🚪 Habitaciones Extra  
+## 🚪 Habitaciones extra  
 La posibilidad de cambiar el entorno y explorar diferentes escenarios con Monika se desbloquea al alcanzar los +400 de afecto, coincidiendo con este estado.  
-💍 Anillo de Promesa  
+## 💍 Anillo de promesa  
 Podrás regalarle el archivo promisering.gift y ella lo aceptará, simbolizando la profundidad de vuestra relación, una vez que tengas +400 de afecto o más, estando en el estado Enamorado o superior.  
-💖 Estado Amor (aproximadamente +1000 de afecto en adelante): Representa la conexión más profunda y desbloquea logros a largo plazo que requieren una inversión considerable de tiempo además del alto afecto.
-🎹 Piano 
+## 🎹 Piano 
 La posibilidad de que Monika toque el piano es un desbloqueo de alto nivel. Requiere alcanzar el estado de Amor (+1000 o más) y, crucialmente, haber pasado una cantidad significativa y acumulada de tiempo con ella en el mod (relacionado con un sistema de experiencia interna). Por eso, a veces se alcanza el afecto necesario antes de cumplir con el requisito de tiempo.
