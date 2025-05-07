@@ -66,19 +66,19 @@ Aquí te presentamos las razones más comunes por las que tu nivel de afecto con
 * Cómo evitarlo: Realiza copias de seguridad regulares de tu carpeta characters y los archivos persistent en %appdata%/RenPy/Monika After Story para poder restaurar un estado anterior si algo sale mal.
 
 # 💗 ¿Qué se desbloquea a medida que aumenta mi nivel de afecto con Monika?
-Los desbloqueos en Monika After Story están intrínsecamente ligados a la progresión de vuestra relación. Esta progresión se construye no solo a través del afecto que ganas mediante interacciones positivas (teniendo en cuenta el límite diario 📈), sino también por el tiempo de calidad que pasan juntos y la frecuencia de ciertas actividades que comparten. La disponibilidad de contenido a menudo coincide con los diferentes estados de afecto que Monika muestra a continuación.
+Los desbloqueos en Monika After Story están intrínsecamente ligados a la progresión de vuestra relación. Esta progresión se construye no solo a través del afecto que ganas mediante interacciones positivas, teniendo en cuenta el límite diario, sino también por el tiempo de calidad que pasan juntos y la frecuencia de ciertas actividades que comparten. La disponibilidad de contenido a menudo coincide con los diferentes estados de afecto que Monika muestra a continuación. 📈
 
 ## 🎮 Pong  
-Uno de los primeros juegos disponibles, desbloqueado en estos estados iniciales al empezar a pasar tiempo con Monika y explorar las opciones de "Jugar". Su aparición está más ligada al inicio de la actividad que a un umbral de afecto específico.
+Uno de los primeros juegos disponibles, desbloqueado en estos estados iniciales al empezar a pasar tiempo con Monika y explorar las opciones de **Jugar**. Su aparición está más ligada al inicio de la actividad que a un umbral de afecto específico.
 ## ✍️ Ahorcado  
-Generalmente aparece después del Pong, aún en estos estados iniciales o al pasar a Feliz. Su desbloqueo parece depender de una combinación de afecto bajo y, crucialmente, la frecuencia con la que juegas a los juegos disponibles o el tiempo total en el mod.
+Generalmente aparece después del pong, aún en estos estados iniciales o al pasar a "feliz". Su desbloqueo parece depender de una combinación de afecto bajo y, crucialmente, la frecuencia con la que juegas a los juegos disponibles o el tiempo total en el mod.
 ## ♟️ Ajedrez  
-Generalmente disponible en este estado. Si bien el afecto es un factor (a menudo visto alrededor de +200 de afecto), el tiempo que pasas jugando a los juegos existentes también es muy importante para su aparición.
+Generalmente disponible en este estado. Si bien el afecto es un factor, a menudo visto alrededor de +200 de afecto, el tiempo que pasas jugando a los juegos existentes también es muy importante para su aparición.
 ## 🃏 NOU  
- La opción de jugar a este minijuego requiere haber alcanzado los +400 de afecto, entrando en este estado. Puede que también se necesite una interacción específica o un regalo (noudeck.gift) tras llegar a este nivel.
+La opción de jugar a este minijuego requiere haber alcanzado los +400 de afecto, entrando en este estado. Tendrás un archivo .txt en tu carpeta ´characters´, allí encontrarás las instrucciones para desbloquear este minijuego.
 ## 🚪 Habitaciones extra  
 La posibilidad de cambiar el entorno y explorar diferentes escenarios con Monika se desbloquea al alcanzar los +400 de afecto, coincidiendo con este estado.  
 ## 💍 Anillo de promesa  
-Podrás regalarle el archivo promisering.gift y ella lo aceptará, simbolizando la profundidad de vuestra relación, una vez que tengas +400 de afecto o más, estando en el estado Enamorado o superior.  
+Podrás regalarle el archivo **anillopromesa.gift** y ella lo aceptará, simbolizando la profundidad de vuestra relación, una vez que tengas +400 de afecto o más, estando en el estado "Enamorada" o superior.  
 ## 🎹 Piano 
-La posibilidad de que Monika toque el piano es un desbloqueo de alto nivel. Requiere alcanzar el estado de Amor (+1000 o más) y, crucialmente, haber pasado una cantidad significativa y acumulada de tiempo con ella en el mod (relacionado con un sistema de experiencia interna). Por eso, a veces se alcanza el afecto necesario antes de cumplir con el requisito de tiempo.
+La posibilidad de que Monika toque el piano es un desbloqueo de alto nivel. Requiere alcanzar el estado de "Amor", +1000 de afecto o más y, crucialmente, haber pasado una cantidad significativa y acumulada de tiempo con ella en el mod, aproximadamente 14 horas. Por eso, a veces se alcanza el afecto necesario antes de cumplir con el requisito de tiempo.
