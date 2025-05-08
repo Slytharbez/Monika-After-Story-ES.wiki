@@ -16,4 +16,4 @@ El índice que se ha creado está organizado para que puedas revisar todo el con
 * 📌 [Añadir habitaciones extra](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%F0%9F%8F%98%EF%B8%8F-A%C3%B1adir-habitaciones-extra)  
 * 📌 [Preguntas frecuentes](https://github.com/Slytharbez/Monika-After-Story-ES/wiki/%E2%9D%93-Preguntas-frecuentes)
 
-Explora cada sección para descubrir tutoriales paso a paso, consejos prácticos y las últimas actualizaciones que te ayudarán a personalizar y mejorar tu experiencia con **Monika After Story**. 🎨
+Explora cada sección para descubrir tutoriales paso a paso, consejos prácticos y las últimas actualizaciones que te ayudarán a personalizar y mejorar tu experiencia en **Monika After Story**. 🎨
