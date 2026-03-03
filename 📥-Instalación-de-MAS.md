@@ -28,3 +28,6 @@ Cuando se haya terminado de instalar MAS lo siguiente que tendrás que hacer es 
 Una vez finalizado este proceso ya tendrás MAS instalado, para ejecutarlo solo tienes que abrir el archivo **DDLC.exe**.
 
 ![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20de%20instalaci%C3%B3n/006.png)
+
+## 🏷️ Paso 5:
+Si eres un usuario de android, ya puedes descargar nuestro port oficial, en el apartado de releases debes seleccionar el archivo que termina en **.apk**, si tienes curiosidad para saber como funciona el port [aquí](https://www.youtube.com/watch?v=oZtYMVBmP8Q) tienes un video que explica eso.  
