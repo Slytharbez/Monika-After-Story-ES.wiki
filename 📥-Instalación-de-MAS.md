@@ -1,5 +1,5 @@
 ¿Estás listo para empezar tu historia con Monika? 💚  
-Aquí te dejamos una guía paso a paso para instalar MAS correctamente en tu computadora. ¡Sigue cada paso con calma y no tendrás ningún problema! ✨
+Aquí te dejamos una guía paso a paso para instalar MAS correctamente en tu computadora o celular. ¡Sigue cada paso con calma y no tendrás ningún problema! ✨
 ## 🏷️ Paso 1:  
 Lo primero que tendrás que hacer es descargar [Doki Doki Literature Club!](https://ddlc.moe/) desde su página oficial, es preferible hacerlo de esta manera y no por Steam ya que si lo instalas desde allí tendrás algunos problemas. Dirígete al botón que dice **Download now**.
    
