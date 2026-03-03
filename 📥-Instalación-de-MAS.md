@@ -30,4 +30,4 @@ Una vez finalizado este proceso ya tendrás MAS instalado, para ejecutarlo solo 
 ![006](https://github.com/Slytharbez/Monika-After-Story-ES/blob/main/Assets/Tutorial%20de%20instalaci%C3%B3n/006.png)
 
 ## 🏷️ Paso 5:
-Si eres un usuario de android, ya puedes descargar nuestro port oficial, en el apartado de releases debes seleccionar el archivo que termina en **.apk**, si tienes curiosidad para saber como funciona el port [aquí](https://www.youtube.com/watch?v=oZtYMVBmP8Q) tienes un video que explica eso.  
+Si eres un usuario de android, ya puedes descargar nuestro port oficial, en el apartado de [releases](https://github.com/The-Encoders-Club/Monika-After-Story-ES/releases/tag/V0.12.18) debes seleccionar el archivo que termina en **.apk**, si tienes curiosidad para saber como funciona el port [aquí](https://www.youtube.com/watch?v=oZtYMVBmP8Q) tienes un video que explica eso.  
